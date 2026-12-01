@@ -1,0 +1,16 @@
+# 构建产物
+/public/
+/resources/_gen/
+
+# Hugo 构建锁
+.hugo_build.lock
+
+# 本地工具链（Hugo 二进制，用于验证构建；不入库）
+/.tools/
+/.cache/
+
+# 本地预览截图
+/.preview/
+
+# macOS
+.DS_Store
