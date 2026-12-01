@@ -1,6 +1,7 @@
 ---
 title: "从工作到生活，我最近用 AI 干了哪些事"
-featureimage: "covers/using-ai-in-community-ops.svg"
+images:
+- covers/using-ai-in-community-ops.svg
 date: 2026-05-11T16:17:02+08:00
 categories:
 - AI
@@ -13,19 +14,8 @@ tags:
 - opencode
 - community
 description: "从搭建官网到做小工具、数据看板，再到表情包和智能体——我最近用 AI 干了哪些事"
-weight: # 输入1可以顶置文章，用来给文章展示排序，不填就默认按时间排序
 draft: false
 comments: true
-showToc: true # 显示目录
-TocOpen: true # 自动展开目录
-hidemeta: false # 是否隐藏文章的元信息，如发布日期、作者等
-disableShare: false # 底部不显示分享栏
-showbreadcrumbs: true #顶部显示当前路径
-cover:
-    image: ""
-    caption: ""
-    alt: ""
-    relative: false
 ---
 
 [上一篇文章](https://faweizhao26.github.io/posts/ai/codex-ai-website/)里，我写了自己用 AI 做了一个导航网站的经历，应该有一些朋友已经看过了。

@@ -1,7 +1,7 @@
 ---
-
 title: "我的 2023 读书记录"
-featureimage: "covers/2023-book-list.svg"
+images:
+- covers/2023-book-list.svg
 date: 2024-01-14T23:33:52+08:00
 categories: 
 - 读书笔记
@@ -9,19 +9,8 @@ tags:
 - read
 - books
 description: ""
-weight: # 输入1可以顶置文章，用来给文章展示排序，不填就默认按时间排序
 draft: false 
 comments: true
-showToc: true # 显示目录
-TocOpen: true # 自动展开目录
-hidemeta: false # 是否隐藏文章的元信息，如发布日期、作者等
-disableShare: false # 底部不显示分享栏
-showbreadcrumbs: true #顶部显示当前路径
-cover:
-    image: ""
-    caption: ""
-    alt: ""
-    relative: false
 ---
 
 相比 2022 年，2023 年，我读书的数量有所增多，但类型却收窄，大部分为文学书籍，其中有多部小说集。

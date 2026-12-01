@@ -1,0 +1,23 @@
+brand:
+  name: Fawei's Blog
+  tagline: 运营人 Fawei 的工作总结与读书笔记
+  slogan: '[@github](https://github.com/faweizhao26) · [@x](https://x.com/faweizhao) · [邮件](mailto:faweizhao26@gmail.com)'
+
+columns:
+  - title: 专栏
+    links:
+      - { label: 社区运营, url: posts/community/ }
+      - { label: AI, url: posts/ai/ }
+      - { label: 读书笔记, url: posts/read/ }
+      - { label: 随笔, url: posts/others/ }
+  - title: 关于
+    links:
+      - { label: 关于我, url: about/ }
+      - { label: 隐私政策, url: privacy/ }
+      - { label: 博客索引, url: posts/ }
+      - { label: RSS 订阅, url: index.xml }
+  - title: 别处
+    links:
+      - { label: 找书吧, url: 'https://zhaoshuba.top', external: true }
+      - { label: GitHub, url: 'https://github.com/faweizhao26', external: true }
+      - { label: X / Twitter, url: 'https://x.com/faweizhao', external: true }

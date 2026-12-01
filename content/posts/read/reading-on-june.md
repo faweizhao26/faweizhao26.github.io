@@ -1,7 +1,7 @@
 ---
-
 title: "六月读书记"
-featureimage: "covers/reading-on-june.svg"
+images:
+- covers/reading-on-june.svg
 date: 2023-07-02T20:30:55+08:00
 categories: 
 - 读书笔记
@@ -9,19 +9,8 @@ tags:
 - read
 - books
 description: ""
-weight: # 输入1可以顶置文章，用来给文章展示排序，不填就默认按时间排序
 draft: false 
 comments: true
-showToc: true # 显示目录
-TocOpen: true # 自动展开目录
-hidemeta: false # 是否隐藏文章的元信息，如发布日期、作者等
-disableShare: false # 底部不显示分享栏
-showbreadcrumbs: true #顶部显示当前路径
-cover:
-    image: ""
-    caption: ""
-    alt: ""
-    relative: false
 ---
 
 六月读了几本不错的书，简单总结一下。

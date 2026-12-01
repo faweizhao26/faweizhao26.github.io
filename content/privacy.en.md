@@ -1,9 +1,6 @@
 ---
 title: "Privacy Policy"
 description: "Privacy Policy of Fawei's Blog"
-showDate: false
-showReadingTime: false
-showViews: false
 ---
 
 Last updated: August 5, 2026

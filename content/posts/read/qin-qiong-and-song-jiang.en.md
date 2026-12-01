@@ -1,6 +1,7 @@
 ---
 title: "Divergent Destinies: Qin Qiong and Song Jiang"
-featureimage: "covers/qin-qiong-and-song-jiang.svg"
+images:
+- covers/qin-qiong-and-song-jiang.svg
 date: 2025-03-01T00:00:00+08:00
 categories:
 - Reading Notes
@@ -9,19 +10,8 @@ tags:
 - classics
 - literature
 description: "A comparative reading of Qin Qiong in Romance of Sui and Tang and Song Jiang in Water Margin."
-weight: # Set to 1 to pin this post; leave empty to sort by date.
 draft: false
 comments: true
-showToc: true
-TocOpen: true
-hidemeta: false
-disableShare: false
-showbreadcrumbs: true
-cover:
-    image: ""
-    caption: ""
-    alt: ""
-    relative: false
 ---
 
 I recently reread *Romance of Sui and Tang* and noticed that Qin Qiong (Qin Shubao) in that novel has some surprisingly thought-provoking similarities with Song Jiang in *Water Margin*. Both are known for loyalty and righteousness. Both rose to prominence in turbulent times. Yet they ended with completely different life outcomes. The comparison is worth careful reflection.

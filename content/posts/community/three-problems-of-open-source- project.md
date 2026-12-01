@@ -1,26 +1,15 @@
 ---
-
 title: "商业公司主导的开源项目发展隐忧探讨"
-featureimage: "covers/three-problems-of-open-source-project.svg"
+images:
+- covers/three-problems-of-open-source-project.svg
 date: 2022-10-18T22:29:29+08:00
 categories: 
 - 运营
 tags: 
 - community
 description: "三个隐忧问题探讨。"
-weight: # 输入1可以顶置文章，用来给文章展示排序，不填就默认按时间排序
 draft: false 
 comments: true
-showToc: true # 显示目录
-TocOpen: true # 自动展开目录
-hidemeta: false # 是否隐藏文章的元信息，如发布日期、作者等
-disableShare: false # 底部不显示分享栏
-showbreadcrumbs: true #顶部显示当前路径
-cover:
-    image: ""
-    caption: ""
-    alt: ""
-    relative: false
 ---
 
 在开源领域里，由商业公司开发并主导的开源项目数不胜数。我相信，它们都有类似的隐忧问题，而这些隐忧问题或许也难以有完美的解决方案。

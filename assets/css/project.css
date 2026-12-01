@@ -1,0 +1,33 @@
+/* 站点自有样式（OINK 只做压缩，不编译 Sass：这里是纯 CSS）
+   文档：https://oink.pgsty.com/zh/docs/customize/brand/ */
+
+/* 首页头像：data/home/*.yaml 里的 markdown 分区（class: td-home-avatar）
+   放了一张图片，这里把它居中并裁成圆形。 */
+.td-home-avatar .td-landing-markdown,
+.td-home-avatar .td-landing-markdown .td-content {
+  text-align: center;
+}
+
+/* 主题把可缩放图片包在一个宽度收缩到内容的 .td-image-zoom__trigger 里，
+   所以居中要作用在这一层，text-align 对它无效。另外 landing 的 markdown
+   分区默认靠左，这里把它的内容列整体居中，头像才落在页面正中。 */
+.td-home-avatar .td-landing-markdown {
+  margin-inline: auto;
+}
+
+.td-home-avatar .td-image-zoom__trigger {
+  margin-inline: auto;
+}
+
+.td-home-avatar .td-landing-markdown img {
+  display: block;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* 头像与首屏之间不留多余空隙 */
+.td-home-avatar.td-landing-section {
+  padding-bottom: 0;
+}

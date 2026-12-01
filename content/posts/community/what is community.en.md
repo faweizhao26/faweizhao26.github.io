@@ -1,26 +1,15 @@
 ---
-
 title: "Community Basics 1 - What Is a Community"
-featureimage: "covers/what-is-community.svg"
+images:
+- covers/what-is-community.svg
 date: 2022-08-16T16:55:29+08:00
 categories:
 - Community Ops
 tags:
 - community
 description: ""
-weight: # Set to 1 to pin this post; leave empty to sort by date.
 draft: false
 comments: true
-showToc: true
-TocOpen: true
-hidemeta: false
-disableShare: false
-showbreadcrumbs: true
-cover:
-    image: ""
-    caption: ""
-    alt: ""
-    relative: false
 ---
 ## The idea of a community
 

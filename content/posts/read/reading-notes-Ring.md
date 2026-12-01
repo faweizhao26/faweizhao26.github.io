@@ -1,7 +1,7 @@
 ---
-
 title: "【读书记】《午夜凶铃》的原著居然是科幻小说？"
-featureimage: "covers/reading-notes-ring.svg"
+images:
+- covers/reading-notes-ring.svg
 date: 2023-06-06T22:50:52+08:00
 categories: 
 - 读书笔记
@@ -9,19 +9,8 @@ tags:
 - read
 - books
 description: ""
-weight: # 输入1可以顶置文章，用来给文章展示排序，不填就默认按时间排序
 draft: false 
 comments: true
-showToc: true # 显示目录
-TocOpen: true # 自动展开目录
-hidemeta: false # 是否隐藏文章的元信息，如发布日期、作者等
-disableShare: false # 底部不显示分享栏
-showbreadcrumbs: true #顶部显示当前路径
-cover:
-    image: ""
-    caption: ""
-    alt: ""
-    relative: false
 ---
 
 已经记不清是何时看了电影《午夜凶铃》，也记不起电影讲了什么故事，只记得里面有一个叫贞子的女鬼，披头散发从电视机中爬出来。而这个经典的画面也在很多作品中被提及和复刻，但大多是玩味。

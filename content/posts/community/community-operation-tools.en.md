@@ -1,26 +1,15 @@
 ---
-
 title: "Tools I Use Most in Community Operations"
-featureimage: "covers/community-operation-tools.svg"
+images:
+- covers/community-operation-tools.svg
 date: 2023-04-07T20:26:26+08:00
 categories:
 - Community Ops
 tags:
 - community
 description: ""
-weight: # Set to 1 to pin this post; leave empty to sort by date.
 draft: false
 comments: true
-showToc: true
-TocOpen: true
-hidemeta: false
-disableShare: false
-showbreadcrumbs: true
-cover:
-    image: ""
-    caption: ""
-    alt: ""
-    relative: false
 ---
 
 As the saying goes, to do a good job, you need good tools. Good tools improve efficiency and reduce repetitive work. Community operations requires skills in many areas: writing, video editing, image processing, and more. To work efficiently, you need tools across these areas.

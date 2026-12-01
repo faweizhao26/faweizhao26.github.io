@@ -1,7 +1,7 @@
 ---
-
 title: "My 2023 Reading Log"
-featureimage: "covers/2023-book-list.svg"
+images:
+- covers/2023-book-list.svg
 date: 2024-01-14T23:33:52+08:00
 categories:
 - Reading Notes
@@ -9,19 +9,8 @@ tags:
 - read
 - books
 description: ""
-weight: # Set to 1 to pin this post; leave empty to sort by date.
 draft: false
 comments: true
-showToc: true
-TocOpen: true
-hidemeta: false
-disableShare: false
-showbreadcrumbs: true
-cover:
-    image: ""
-    caption: ""
-    alt: ""
-    relative: false
 ---
 
 Compared with 2022, I read more books in 2023, but the range of genres narrowed. Most were literary works, and many were short story collections.

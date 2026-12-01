@@ -1,7 +1,7 @@
 ---
-
 title: "The Pain of KubeSphere Going Closed"
-featureimage: "covers/the-end-of-kubesphere.svg"
+images:
+- covers/the-end-of-kubesphere.svg
 date: 2025-08-01T16:26:26+08:00
 categories:
 - Community Ops
@@ -9,19 +9,8 @@ tags:
 - community
 - KubeSphere
 description: "The end of KubeSphere open source"
-weight: # Set to 1 to pin this post; leave empty to sort by date.
 draft: false
 comments: true
-showToc: true
-TocOpen: true
-hidemeta: false
-disableShare: false
-showbreadcrumbs: true
-cover:
-    image: ""
-    caption: ""
-    alt: ""
-    relative: false
 ---
 
 Yesterday I saw someone post this image in a KubeSphere group:

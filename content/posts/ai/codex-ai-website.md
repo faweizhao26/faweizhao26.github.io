@@ -1,7 +1,7 @@
 ---
-
 title: "一个非技术人员，用 Codex + AI 两小时做出网站的真实经历"
-featureimage: "covers/codex-ai-website.svg"
+images:
+- covers/codex-ai-website.svg
 date: 2026-02-28T23:00:00+08:00
 categories:
 - AI
@@ -10,19 +10,8 @@ tags:
 - codex
 - website
 description: "一个非技术人员用 Codex + AI 两小时做出网站的真实经历"
-weight: # 输入1可以顶置文章，用来给文章展示排序，不填就默认按时间排序
 draft: false
 comments: true
-showToc: true # 显示目录
-TocOpen: true # 自动展开目录
-hidemeta: false # 是否隐藏文章的元信息，如发布日期、作者等
-disableShare: false # 底部不显示分享栏
-showbreadcrumbs: true #顶部显示当前路径
-cover:
-    image: ""
-    caption: ""
-    alt: ""
-    relative: false
 ---
 
 这几年，我逐渐养成了阅读电子书的习惯，也陆续收藏了不少电子书资源网站。

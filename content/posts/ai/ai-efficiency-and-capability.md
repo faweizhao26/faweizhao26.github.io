@@ -1,6 +1,7 @@
 ---
 title: "我用 AI 工作的两条线：提效，和拓展能力边界"
-featureimage: "covers/ai-efficiency-and-capability.svg"
+images:
+- covers/ai-efficiency-and-capability.svg
 date: 2026-09-28T08:40:00+08:00
 categories:
   - AI
@@ -10,8 +11,6 @@ tags:
 description: "结合演讲整理、邮件自动化、社区看板与大会官网，分享用 AI 提效和拓展能力边界的实践。"
 draft: false
 comments: true
-showToc: true
-showbreadcrumbs: true
 ---
 
 AI 发展很快，也已经进入各行各业。过去一段时间，我越来越明显地感受到，AI 对我的价值主要在两个方向：一是提效，二是拓展能力边界。

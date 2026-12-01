@@ -1,6 +1,7 @@
 ---
 title: "Claude Duet 发布，开源 AI 同事上线"
-featureimage: "covers/open-duet-ai-colleague.png"
+images:
+- covers/open-duet-ai-colleague.png
 date: 2026-10-23T10:38:00+08:00
 categories:
   - AI
@@ -10,8 +11,6 @@ tags:
 description: "Anthropic 发布个人 AI 代理 Claude Duet 不到一天，开源版 Open Duet 冲上 GitHub Trending：自托管、带审批闸门、数据自己掌控的 AI 同事工作台。"
 draft: false
 comments: true
-showToc: true
-showbreadcrumbs: true
 ---
 
 10 月 21 日，Anthropic 发布了它的"个人 AI 代理"——Claude Duet，一个会主动来找你的助手：每天早上发一份待办简报，盯着你连的各种应用，只在需要你注意时才发消息，动手之前先问你一句。研究预览版当天开放 waitlist，先给美国的 Pro 和 Max 订阅用户，跑在 Opus 5.5 上，iOS、Android、Web 各有一个独立入口。

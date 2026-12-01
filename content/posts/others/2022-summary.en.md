@@ -1,26 +1,15 @@
 ---
-
 title: "My 2022 Recap"
-featureimage: "covers/2022-summary.svg"
+images:
+- covers/2022-summary.svg
 date: 2023-01-01T11:27:29+08:00
 categories:
 - Life
 tags:
 - summary
 description: ""
-weight: # Set to 1 to pin this post; leave empty to sort by date.
 draft: false
 comments: true
-showToc: true
-TocOpen: true
-hidemeta: false
-disableShare: false
-showbreadcrumbs: true
-cover:
-    image: ""
-    caption: ""
-    alt: ""
-    relative: false
 ---
 
 Every year-end I feel time flies, and this year is no exception. But I believe as long as I make progress compared with last year, the year is not a failure. This is my third year writing a year-end recap. This time I started early, so I will write a bit more.

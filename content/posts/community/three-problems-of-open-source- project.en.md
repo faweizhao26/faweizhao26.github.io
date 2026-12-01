@@ -1,26 +1,15 @@
 ---
-
 title: "Concerns About Company-Led Open-Source Projects"
-featureimage: "covers/three-problems-of-open-source-project.svg"
+images:
+- covers/three-problems-of-open-source-project.svg
 date: 2022-10-18T22:29:29+08:00
 categories:
 - Community Ops
 tags:
 - community
 description: "Three concerns to discuss."
-weight: # Set to 1 to pin this post; leave empty to sort by date.
 draft: false
 comments: true
-showToc: true
-TocOpen: true
-hidemeta: false
-disableShare: false
-showbreadcrumbs: true
-cover:
-    image: ""
-    caption: ""
-    alt: ""
-    relative: false
 ---
 
 In open source, countless projects are developed and led by commercial companies. I believe they share similar concerns, and those concerns may not have perfect solutions.

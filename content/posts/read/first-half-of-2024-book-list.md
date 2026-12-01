@@ -1,7 +1,7 @@
 ---
-
 title: "2024 上半年读书记录"
-featureimage: "covers/first-half-of-2024-book-list.svg"
+images:
+- covers/first-half-of-2024-book-list.svg
 date: 2024-07-14T17:33:52+08:00
 categories: 
 - 读书笔记
@@ -9,19 +9,8 @@ tags:
 - read
 - books
 description: ""
-weight: # 输入1可以顶置文章，用来给文章展示排序，不填就默认按时间排序
 draft: false 
 comments: true
-showToc: true # 显示目录
-TocOpen: true # 自动展开目录
-hidemeta: false # 是否隐藏文章的元信息，如发布日期、作者等
-disableShare: false # 底部不显示分享栏
-showbreadcrumbs: true #顶部显示当前路径
-cover:
-    image: ""
-    caption: ""
-    alt: ""
-    relative: false
 ---
 
 每到需要总结或者可以总结的时候，就会感叹时间消逝之快。转眼间，2024 年的一半已经结束了。得益于过年假期时间的充足，今年上半年就读了将近 20 本书。想了一下，还是水一篇总结文章。

@@ -1,7 +1,7 @@
 ---
-
 title: "June Reading Notes"
-featureimage: "covers/reading-on-june.svg"
+images:
+- covers/reading-on-june.svg
 date: 2023-07-02T20:30:55+08:00
 categories:
 - Reading Notes
@@ -9,19 +9,8 @@ tags:
 - read
 - books
 description: ""
-weight: # Set to 1 to pin this post; leave empty to sort by date.
 draft: false
 comments: true
-showToc: true
-TocOpen: true
-hidemeta: false
-disableShare: false
-showbreadcrumbs: true
-cover:
-    image: ""
-    caption: ""
-    alt: ""
-    relative: false
 ---
 
 I finished several good books in June and want to summarize briefly.

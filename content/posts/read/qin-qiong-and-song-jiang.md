@@ -1,6 +1,7 @@
 ---
 title: "秦琼与宋江的殊途不同归"
-featureimage: "covers/qin-qiong-and-song-jiang.svg"
+images:
+- covers/qin-qiong-and-song-jiang.svg
 date: 2025-03-01T00:00:00+08:00
 categories:
 - 读书笔记
@@ -9,19 +10,8 @@ tags:
 - classics
 - literature
 description: "重读《隋唐演义》与《水浒传》，对比秦琼与宋江的人生分野。"
-weight: # 输入1可以顶置文章，用来给文章展示排序，不填就默认按时间排序
 draft: false
 comments: true
-showToc: true # 显示目录
-TocOpen: true # 自动展开目录
-hidemeta: false # 是否隐藏文章的元信息，如发布日期、作者等
-disableShare: false # 底部不显示分享栏
-showbreadcrumbs: true #顶部显示当前路径
-cover:
-    image: ""
-    caption: ""
-    alt: ""
-    relative: false
 ---
 
 近来重读《隋唐演义》，发现书中描写的秦琼秦叔宝，与《水浒传》中的宋江，竟有几分耐人寻味的相似之处。两人同样以“忠义”著称，也都在乱世中崭露头角，却最终走向截然不同的人生归宿。细加对比，颇值得玩味。

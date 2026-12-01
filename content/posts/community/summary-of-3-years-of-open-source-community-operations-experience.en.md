@@ -1,7 +1,7 @@
 ---
-
 title: "Three Years of Open-Source Community Operations: What I Did"
-featureimage: "covers/summary-of-3-years-of-open-source-community-operations-experience.svg"
+images:
+- covers/summary-of-3-years-of-open-source-community-operations-experience.svg
 date: 2024-06-04T17:29:29+08:00
 categories:
 - Community Ops
@@ -9,19 +9,8 @@ tags:
 - community
 - KubeSphere
 description: "A summary of three years of experience."
-weight: # Set to 1 to pin this post; leave empty to sort by date.
 draft: false
 comments: true
-showToc: true
-TocOpen: true
-hidemeta: false
-disableShare: false
-showbreadcrumbs: true
-cover:
-    image: ""
-    caption: ""
-    alt: ""
-    relative: false
 ---
 
 More than three years ago, I joined the QingCloud KubeSphere team to do open-source community operations. Before that, my understanding of open source was shallow and I lacked experience. After three years, I cannot claim big achievements, but I have learned a lot. In this post I整理 and share those lessons.

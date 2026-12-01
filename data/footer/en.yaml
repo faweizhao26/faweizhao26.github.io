@@ -1,0 +1,23 @@
+brand:
+  name: Fawei's Blog
+  tagline: Operations notes and reading reflections by Fawei
+  slogan: '[@github](https://github.com/faweizhao26) · [@x](https://x.com/faweizhao) · [email](mailto:faweizhao26@gmail.com)'
+
+columns:
+  - title: Columns
+    links:
+      - { label: Community Ops, url: posts/community/ }
+      - { label: AI, url: posts/ai/ }
+      - { label: Reading, url: posts/read/ }
+      - { label: Essays, url: posts/others/ }
+  - title: About
+    links:
+      - { label: About me, url: about/ }
+      - { label: Privacy policy, url: privacy/ }
+      - { label: All posts, url: posts/ }
+      - { label: RSS feed, url: index.xml }
+  - title: Elsewhere
+    links:
+      - { label: Zhaoshuba, url: 'https://zhaoshuba.top', external: true }
+      - { label: GitHub, url: 'https://github.com/faweizhao26', external: true }
+      - { label: X / Twitter, url: 'https://x.com/faweizhao', external: true }

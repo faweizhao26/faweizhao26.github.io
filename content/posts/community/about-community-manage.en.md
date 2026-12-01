@@ -1,7 +1,7 @@
 ---
-
 title: "My Years in Community Operations"
-featureimage: "covers/about-community-manage.svg"
+images:
+- covers/about-community-manage.svg
 date: 2022-05-24T22:29:29+08:00
 categories:
 - Community Ops
@@ -9,19 +9,8 @@ tags:
 - community
 - KubeSphere
 description: "I will share what a community is, how to operate one, and what I have learned."
-weight: # Set to 1 to pin this post; leave empty to sort by date.
 draft: false
 comments: true
-showToc: true
-TocOpen: true
-hidemeta: false
-disableShare: false
-showbreadcrumbs: true
-cover:
-    image: ""
-    caption: ""
-    alt: ""
-    relative: false
 ---
 
 > I will share what a community is, how to operate one, and what I have learned.

@@ -1,26 +1,15 @@
 ---
-
 title: "社区基础普及 2 —— 社区运营是什么"
-featureimage: "covers/what-is-community-operation.svg"
+images:
+- covers/what-is-community-operation.svg
 date: 2022-08-18T13:25:29+08:00
 categories: 
 - 运营
 tags: 
 - community
 description: ""
-weight: # 输入1可以顶置文章，用来给文章展示排序，不填就默认按时间排序
 draft: false 
 comments: true
-showToc: true # 显示目录
-TocOpen: true # 自动展开目录
-hidemeta: false # 是否隐藏文章的元信息，如发布日期、作者等
-disableShare: false # 底部不显示分享栏
-showbreadcrumbs: true #顶部显示当前路径
-cover:
-    image: ""
-    caption: ""
-    alt: ""
-    relative: false
 ---
 上文说过，社区（互联网社区）是有生命周期的，是一个从无到有又从有到无的过程。而为了延续社区的生命周期，让社区能够健壮的生存下去，必须采取一些外加手段，这一行为我们可以称之为社区运营。
 

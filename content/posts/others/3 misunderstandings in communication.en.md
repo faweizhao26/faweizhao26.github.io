@@ -1,26 +1,15 @@
 ---
-
 title: "Three Misconceptions in Communication"
-featureimage: "covers/3-misunderstandings-in-communication.svg"
+images:
+- covers/3-misunderstandings-in-communication.svg
 date: 2022-08-24T15:25:29+08:00
 categories:
 - Life
 tags:
 - communication
 description: ""
-weight: # Set to 1 to pin this post; leave empty to sort by date.
 draft: false
 comments: true
-showToc: true
-TocOpen: true
-hidemeta: false
-disableShare: false
-showbreadcrumbs: true
-cover:
-    image: ""
-    caption: ""
-    alt: ""
-    relative: false
 ---
 
 Whether at work or in life, communication is indispensable.

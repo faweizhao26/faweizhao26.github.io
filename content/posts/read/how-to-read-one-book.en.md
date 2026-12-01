@@ -1,26 +1,15 @@
 ---
-
 title: "How I Imagine Reading a Book"
-featureimage: "covers/how-to-read-one-book.svg"
+images:
+- covers/how-to-read-one-book.svg
 date: 2022-06-18T18:23:31+08:00
 categories:
 - Reading Notes
 tags:
 - read
 description: ""
-weight: # Set to 1 to pin this post; leave empty to sort by date.
 draft: false
 comments: true
-showToc: true
-TocOpen: true
-hidemeta: false
-disableShare: false
-showbreadcrumbs: true
-cover:
-    image: ""
-    caption: ""
-    alt: ""
-    relative: false
 ---
 
 I have always had some ideas about how to read books. Even if I do not always follow them, I want to write them down in case they help others.

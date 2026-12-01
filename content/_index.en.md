@@ -1,4 +1,4 @@
 ---
 title: "Fawei's Blog"
-layout: "profile"
+description: Operations notes and reading reflections by Fawei
 ---

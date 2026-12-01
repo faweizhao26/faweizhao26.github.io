@@ -1,26 +1,15 @@
 ---
-
 title: "大同游记：“特种兵式”旅游初体验"
-featureimage: "covers/the-journey-to-datong.svg"
+images:
+- covers/the-journey-to-datong.svg
 date: 2023-06-30T15:30:29+08:00
 categories: 
 - 其他
 tags: 
 - journey
 description: ""
-weight: # 输入1可以顶置文章，用来给文章展示排序，不填就默认按时间排序
 draft: false 
 comments: true
-showToc: true # 显示目录
-TocOpen: true # 自动展开目录
-hidemeta: false # 是否隐藏文章的元信息，如发布日期、作者等
-disableShare: false # 底部不显示分享栏
-showbreadcrumbs: true #顶部显示当前路径
-cover:
-    image: ""
-    caption: ""
-    alt: ""
-    relative: false
 ---
 
 端午三天小长假，可不能浪费了，一番讨论后，我和我老婆最终决定去山西大同。大同离北京比较近，人文气息浓厚，有云冈石窟、悬空寺等著名景点。这是我们选择大同的主要原因。

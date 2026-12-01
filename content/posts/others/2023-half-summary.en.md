@@ -1,26 +1,15 @@
 ---
-
 title: "32, Not 23"
-featureimage: "covers/2023-half-summary.svg"
+images:
+- covers/2023-half-summary.svg
 date: 2023-06-13T22:30:29+08:00
 categories:
 - Life
 tags:
 - summary
 description: ""
-weight: # Set to 1 to pin this post; leave empty to sort by date.
 draft: false
 comments: true
-showToc: true
-TocOpen: true
-hidemeta: false
-disableShare: false
-showbreadcrumbs: true
-cover:
-    image: ""
-    caption: ""
-    alt: ""
-    relative: false
 ---
 
 Time is like a shadow. You can never catch it. If you hurry, it hurries. If you slow down, it slows down.

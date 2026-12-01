@@ -1,7 +1,7 @@
 ---
-
 title: "A Year and a Half in Open-Source Community Operations"
-featureimage: "covers/open-source-community-manage.svg"
+images:
+- covers/open-source-community-manage.svg
 date: 2022-06-05T08:29:29+08:00
 categories:
 - Community Ops
@@ -9,19 +9,8 @@ tags:
 - community
 - KubeSphere
 description: "Based on KubeSphere, I share what I have learned about open-source community operations and the surprises of this work."
-weight: # Set to 1 to pin this post; leave empty to sort by date.
 draft: false
 comments: true
-showToc: true
-TocOpen: true
-hidemeta: false
-disableShare: false
-showbreadcrumbs: true
-cover:
-    image: ""
-    caption: ""
-    alt: ""
-    relative: false
 ---
 
 In the previous [post](https://faweizhao26.github.io/posts/community/about-community-manage/) I mentioned that I joined QingCloud at the end of January 2021 as the operations manager for the KubeSphere open-source community. It has now been a year and a half.

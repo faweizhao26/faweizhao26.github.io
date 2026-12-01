@@ -1,26 +1,15 @@
 ---
-
 title: "Datong Trip: My First 'Special Forces' Tour"
-featureimage: "covers/the-journey-to-datong.svg"
+images:
+- covers/the-journey-to-datong.svg
 date: 2023-06-30T15:30:29+08:00
 categories:
 - Life
 tags:
 - journey
 description: ""
-weight: # Set to 1 to pin this post; leave empty to sort by date.
 draft: false
 comments: true
-showToc: true
-TocOpen: true
-hidemeta: false
-disableShare: false
-showbreadcrumbs: true
-cover:
-    image: ""
-    caption: ""
-    alt: ""
-    relative: false
 ---
 
 During the Dragon Boat Festival three-day holiday, my wife and I decided to visit Datong in Shanxi. It is close to Beijing and rich in history, with attractions like the Yungang Grottoes and the Hanging Temple. That is why we chose it.

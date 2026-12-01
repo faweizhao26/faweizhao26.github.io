@@ -1,0 +1,8 @@
+{{/* 站点自定义 <head> 尾部内容，插入在 </head> 之前、Google Analytics 之前。
+   文档：https://oink.pgsty.com/zh/docs/admin/analytics/ */ -}}
+
+{{/* Umami 统计：只在生产构建中加载，本地 hugo server 预览不会上报。 */ -}}
+{{ if hugo.IsProduction }}
+<script defer src="https://cloud.umami.is/script.js"
+        data-website-id="270d3165-e850-4ae7-8e6c-aa6baa41421d"></script>
+{{ end }}

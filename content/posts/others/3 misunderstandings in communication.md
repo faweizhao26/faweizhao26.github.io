@@ -1,26 +1,15 @@
 ---
-
 title: "沟通中的 3 个误区"
-featureimage: "covers/3-misunderstandings-in-communication.svg"
+images:
+- covers/3-misunderstandings-in-communication.svg
 date: 2022-08-24T15:25:29+08:00
 categories: 
 - 其他
 tags: 
 - communication
 description: ""
-weight: # 输入1可以顶置文章，用来给文章展示排序，不填就默认按时间排序
 draft: false 
 comments: true
-showToc: true # 显示目录
-TocOpen: true # 自动展开目录
-hidemeta: false # 是否隐藏文章的元信息，如发布日期、作者等
-disableShare: false # 底部不显示分享栏
-showbreadcrumbs: true #顶部显示当前路径
-cover:
-    image: ""
-    caption: ""
-    alt: ""
-    relative: false
 ---
 
 不管是在工作中，还是在生活中，沟通都是不可或缺的。

@@ -1,7 +1,7 @@
 ---
-
 title: "Thoughts on E-Reading"
-featureimage: "covers/e-reading.svg"
+images:
+- covers/e-reading.svg
 date: 2024-05-29T14:30:55+08:00
 categories:
 - Reading Notes
@@ -9,19 +9,8 @@ tags:
 - read
 - books
 description: ""
-weight: # Set to 1 to pin this post; leave empty to sort by date.
 draft: false
 comments: true
-showToc: true
-TocOpen: true
-hidemeta: false
-disableShare: false
-showbreadcrumbs: true
-cover:
-    image: ""
-    caption: ""
-    alt: ""
-    relative: false
 ---
 
 Thanks to smartphones and smart devices, e-reading has become popular and is the main reading method for many people.

@@ -1,0 +1,23 @@
+# 中文首页 —— 头像 + 简介 + 三个入口
+# 分区文档：https://oink.pgsty.com/zh/docs/customize/home/
+sections:
+  # 头像：用 markdown 分区渲染 avatar: 里的那张图，
+  # 居中与圆形由 assets/css/project.css 负责
+  - type: markdown
+    key: avatar
+  - hero
+
+avatar:
+  class: td-home-avatar
+  body: |
+    ![Fawei 的头像](/images/avatar.jpg)
+
+hero:
+  align: center
+  title_lines:
+    - words: [{ text: Hi }]
+  lead: 这里是运营人 Fawei 的工作总结与读书笔记<br>👏🏼欢迎光临<br>👇联系方式
+  actions:
+    - { label: "👨🏻‍💻 社区运营", url: posts/community/, style: primary }
+    - { label: "📕 读书笔记", url: posts/read/, style: ghost }
+    - { label: "🏖 其他", url: posts/others/, style: ghost }

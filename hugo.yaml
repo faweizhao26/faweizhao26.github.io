@@ -1,0 +1,158 @@
+# Fawei's Blog — OINK 站点配置
+# 主题：https://oink.pgsty.com/  （v1.8.0，以 git submodule 引入 themes/oink）
+# 站点文档：https://oink.pgsty.com/zh/docs/customize/config/
+
+baseURL: https://faweizhao26.github.io/
+title: Fawei's Blog
+theme: oink
+
+enableRobotsTXT: true
+enableEmoji: true
+enableInlineShortcodes: true
+enableGitInfo: true
+
+timeZone: Asia/Shanghai
+
+buildDrafts: false
+buildFuture: false
+buildExpired: false
+
+# 默认语言为中文，且不带路径前缀；英文在 /en/ 下
+defaultContentLanguage: zh-cn
+defaultContentLanguageInSubdir: false
+
+languages:
+  zh-cn:
+    label: 简体中文
+    locale: zh-CN
+    weight: 1
+    title: Fawei's Blog
+    hasCJKLanguage: true
+    params:
+      description: 运营人 Fawei 的工作总结与读书笔记
+    menus:
+      main:
+        - { identifier: about, name: "🙋🏻‍♂️ 关于", pageRef: /about, weight: 10 }
+        - { identifier: community, name: 社区运营, pageRef: /posts/community, weight: 20 }
+        - { identifier: ai, name: AI, pageRef: /posts/ai, weight: 30 }
+        - { identifier: read, name: 读书, pageRef: /posts/read, weight: 40 }
+        - { identifier: life, name: 随笔, pageRef: /posts/others, weight: 50 }
+        - { identifier: x, name: X, url: https://x.com/faweizhao, weight: 60 }
+        - { identifier: zhaoshuba, name: 找书吧, url: https://zhaoshuba.top, weight: 70 }
+  en:
+    label: English
+    locale: en-US
+    weight: 2
+    title: Fawei's Blog
+    params:
+      description: Operations notes and reading reflections by Fawei
+    menus:
+      main:
+        - { identifier: about, name: About, pageRef: /about, weight: 10 }
+        - { identifier: community, name: Community Ops, pageRef: /posts/community, weight: 20 }
+        - { identifier: ai, name: AI, pageRef: /posts/ai, weight: 30 }
+        - { identifier: read, name: Reading, pageRef: /posts/read, weight: 40 }
+        - { identifier: life, name: Essays, pageRef: /posts/others, weight: 50 }
+        - { identifier: x, name: X, url: https://x.com/faweizhao, weight: 60 }
+        - { identifier: zhaoshuba, name: Zhaoshuba, url: https://zhaoshuba.top, weight: 70 }
+
+# 三项 Goldmark 前置：OINK 的原生 Markdown 组件依赖它们，Hugo 不会继承主题设置
+markup:
+  goldmark:
+    renderer:
+      unsafe: true # 允许内容里的行内 HTML
+    parser:
+      attribute:
+        block: true # 支持 {.steps} {.cards} {caption=} 等属性行
+      wrapStandAloneImageWithinParagraph: false # 块级图片才能携带属性行
+    extensions:
+      passthrough:
+        enable: true
+        delimiters:
+          block: [['\[', '\]'], ['$$', '$$']]
+          inline: [['\(', '\)']]
+  highlight:
+    noClasses: false # 代码高亮随深浅色模式切换
+  tableOfContents:
+    endLevel: 4
+
+# 写了 outputs 就整体替换 Hugo 默认值，RSS 必须显式写出
+outputs:
+  home: [HTML, RSS, markdown, LLMS]
+  page: [HTML, markdown]
+  section: [HTML, RSS, print, markdown]
+
+# 这是完整列表：只写 tag 会让 categories 消失
+taxonomies:
+  tag: tags
+  category: categories
+
+params:
+  # 本地全文检索（默认关闭，需要显式打开）
+  offline_search: true
+
+  logo: logo.svg
+
+  copyright:
+    authors: Fawei
+    from_year: 2022
+
+  # 打开页面操作菜单里的「编辑本页 / 提交议题」链接
+  github_repo: https://github.com/faweizhao26/faweizhao26.github.io
+  github_branch: master
+
+  # giscus 评论（主题原生支持；四个必填键缺一个就只告警、不渲染）
+  comments:
+    enable: true
+    type: giscus
+    giscus:
+      repo: faweizhao26/faweizhao26.github.io
+      repoId: R_kgDOHZXQYQ
+      category: General
+      categoryId: DIC_kwDOHZXQYc4C3d7B
+      mapping: pathname
+      strict: 0
+      reactionsEnabled: 1
+      emitMetadata: 0
+      inputPosition: bottom
+      theme: auto
+      loading: lazy
+
+  ui:
+    # 外观预设：Paper 为站点默认，六套全部开放给读者切换
+    preset: paper
+    preset_menu: [paper, slate, github, ink, news, terminal]
+    dark_mode: true
+
+    # 目录名叫 posts，不是主题默认的 blog
+    blog_section: posts
+    blog_index: cards
+    blog_index_columns: 3
+    blog_index_size: 12
+    section_index: cards
+    section_index_columns: 2
+
+    # 文章题图（原 featureimage）以带框配图形式显示在标题上方
+    featured_image: banner
+    reading_time: true
+    image_zoom: true
+    share: [x, weibo, email, copy]
+
+    toc_taxonomies: true
+    sidebar_icon_policy: groups
+    sidebar_menu_foldable: true
+
+  # 页脚：fat 形态读取 data/footer/<语言>.yaml
+  footer_center_info: ''
+
+# 隐私增强：内嵌第三方内容时使用
+privacy:
+  x:
+    enableDNT: true
+    simple: true
+  vimeo:
+    disabled: false
+    simple: true
+  youtube:
+    disabled: false
+    privacyEnhanced: true

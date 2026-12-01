@@ -1,26 +1,15 @@
 ---
-
 title: "32 不是 23"
-featureimage: "covers/2023-half-summary.svg"
+images:
+- covers/2023-half-summary.svg
 date: 2023-06-13T22:30:29+08:00
 categories: 
 - 其他
 tags: 
 - summary
 description: ""
-weight: # 输入1可以顶置文章，用来给文章展示排序，不填就默认按时间排序
 draft: false 
 comments: true
-showToc: true # 显示目录
-TocOpen: true # 自动展开目录
-hidemeta: false # 是否隐藏文章的元信息，如发布日期、作者等
-disableShare: false # 底部不显示分享栏
-showbreadcrumbs: true #顶部显示当前路径
-cover:
-    image: ""
-    caption: ""
-    alt: ""
-    relative: false
 ---
 
 时间犹如影子，你永远抓不住它，你快它也快，你慢它也慢。

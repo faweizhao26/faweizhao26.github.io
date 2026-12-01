@@ -1,6 +1,7 @@
 ---
 title: "How I Use AI in Work and Life Lately"
-featureimage: "covers/using-ai-in-community-ops.svg"
+images:
+- covers/using-ai-in-community-ops.svg
 date: 2026-05-11T16:17:02+08:00
 categories:
 - AI
@@ -13,19 +14,8 @@ tags:
 - opencode
 - community
 description: "From building official websites and data dashboards to creating stickers and AI agents — how I use AI these days"
-weight: # Set to 1 to pin this post; leave empty to sort by date.
 draft: false
 comments: true
-showToc: true
-TocOpen: true
-hidemeta: false
-disableShare: false
-showbreadcrumbs: true
-cover:
-    image: ""
-    caption: ""
-    alt: ""
-    relative: false
 ---
 
 In my [previous article](https://faweizhao26.github.io/posts/ai/codex-ai-website/), I shared the story of how I used AI to build a navigation website. Some of you might have already read it.

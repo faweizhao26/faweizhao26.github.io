@@ -1,0 +1,23 @@
+# English home page — avatar + intro + three entries
+# Sections: https://oink.pgsty.com/zh/docs/customize/home/
+sections:
+  # The avatar is a markdown section rendering the image in `avatar:`;
+  # centering and the round crop live in assets/css/project.css.
+  - type: markdown
+    key: avatar
+  - hero
+
+avatar:
+  class: td-home-avatar
+  body: |
+    ![Fawei's avatar](/images/avatar.jpg)
+
+hero:
+  align: center
+  title_lines:
+    - words: [{ text: Hi }]
+  lead: Operations notes and reading reflections<br>👏 Welcome<br>👇 Get in touch
+  actions:
+    - { label: "👨🏻‍💻 Community Ops", url: posts/community/, style: primary }
+    - { label: "📕 Reading", url: posts/read/, style: ghost }
+    - { label: "🏖 Essays", url: posts/others/, style: ghost }

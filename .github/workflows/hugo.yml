@@ -27,11 +27,13 @@ jobs:
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
-          extended: true
+          # OINK 1.8.0 是纯 CSS 主题，不需要 extended 构建；
+          # 版本与本地验证过的保持一致（主题要求 Hugo 0.170+）
+          hugo-version: '0.171.0'
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Build
-        run: hugo --minify
+        run: hugo --gc --minify --printPathWarnings
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v4
         with:

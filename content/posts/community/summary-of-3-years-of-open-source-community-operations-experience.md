@@ -1,7 +1,7 @@
 ---
-
 title: "做开源社区运营三年，我都做了什么？"
-featureimage: "covers/summary-of-3-years-of-open-source-community-operations-experience.svg"
+images:
+- covers/summary-of-3-years-of-open-source-community-operations-experience.svg
 date: 2024-06-04T17:29:29+08:00
 categories: 
 - 运营
@@ -9,19 +9,8 @@ tags:
 - community
 - KubeSphere
 description: "三年的经验总结。"
-weight: # 输入1可以顶置文章，用来给文章展示排序，不填就默认按时间排序
 draft: false 
 comments: true
-showToc: true # 显示目录
-TocOpen: true # 自动展开目录
-hidemeta: false # 是否隐藏文章的元信息，如发布日期、作者等
-disableShare: false # 底部不显示分享栏
-showbreadcrumbs: true #顶部显示当前路径
-cover:
-    image: ""
-    caption: ""
-    alt: ""
-    relative: false
 ---
 
 三年多以前，我进入青云科技 KubeSphere 团队，做开源社区运营工作。此前，我对开源和开源社区只有非常浅薄的认知，也缺乏开源社区运营经验。如今，我已做此项工作满三年，不敢说有很多成果，但确实学习到了非常多的经验。本篇文章，我就将这些经验做一些梳理，分享给大家。

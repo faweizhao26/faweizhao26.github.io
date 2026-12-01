@@ -1,7 +1,7 @@
 ---
-
 title: "2022 年我读了这些书"
-featureimage: "covers/2022-book-list.svg"
+images:
+- covers/2022-book-list.svg
 date: 2022-12-30T13:14:52+08:00
 categories: 
 - 读书笔记
@@ -9,19 +9,8 @@ tags:
 - read
 - books
 description: ""
-weight: # 输入1可以顶置文章，用来给文章展示排序，不填就默认按时间排序
 draft: false 
 comments: true
-showToc: true # 显示目录
-TocOpen: true # 自动展开目录
-hidemeta: false # 是否隐藏文章的元信息，如发布日期、作者等
-disableShare: false # 底部不显示分享栏
-showbreadcrumbs: true #顶部显示当前路径
-cover:
-    image: ""
-    caption: ""
-    alt: ""
-    relative: false
 ---
 
 相比去年，今年在读书的数量和类型两方面都有所突破。大致有 19 本（可能会有遗漏），涉及科幻、历史、推理、科普、科技科普（开源）、文学等多个方向。

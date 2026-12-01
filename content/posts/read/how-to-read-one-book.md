@@ -1,26 +1,15 @@
 ---
-
 title: "我设想的读书方法"
-featureimage: "covers/how-to-read-one-book.svg"
+images:
+- covers/how-to-read-one-book.svg
 date: 2022-06-18T18:23:31+08:00
 categories: 
 - 读书笔记
 tags: 
 - read
 description: ""
-weight: # 输入1可以顶置文章，用来给文章展示排序，不填就默认按时间排序
 draft: false 
 comments: true
-showToc: true # 显示目录
-TocOpen: true # 自动展开目录
-hidemeta: false # 是否隐藏文章的元信息，如发布日期、作者等
-disableShare: false # 底部不显示分享栏
-showbreadcrumbs: true #顶部显示当前路径
-cover:
-    image: ""
-    caption: ""
-    alt: ""
-    relative: false
 ---
 
 在我的脑海里一直有一些关于读书的方法，即便我没有按照这些方法来读书，但我还是想将其梳理成文，或许对其他人会有帮助。

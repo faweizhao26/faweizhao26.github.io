@@ -1,6 +1,7 @@
 ---
 title: "程咬金和韦小宝：两个福将的不同人生"
-featureimage: "covers/cheng-yaojin-and-wei-xiaobao.svg"
+images:
+- covers/cheng-yaojin-and-wei-xiaobao.svg
 date: 2025-04-01T00:00:00+08:00
 categories:
 - 读书笔记
@@ -9,19 +10,8 @@ tags:
 - classics
 - literature
 description: "同为福将，程咬金与韦小宝却走出了两条不同的人生道路。"
-weight: # 输入1可以顶置文章，用来给文章展示排序，不填就默认按时间排序
 draft: false
 comments: true
-showToc: true # 显示目录
-TocOpen: true # 自动展开目录
-hidemeta: false # 是否隐藏文章的元信息，如发布日期、作者等
-disableShare: false # 底部不显示分享栏
-showbreadcrumbs: true #顶部显示当前路径
-cover:
-    image: ""
-    caption: ""
-    alt: ""
-    relative: false
 ---
 
 在许多文学作品中，总会出现这样一类人物：他们并非凭借天赋异禀或逆天机缘改变命运，而是一路“运气在线”，仿佛被命运眷顾。这类人物，常被称为“福将”。

@@ -1,7 +1,7 @@
 ---
-
 title: "做开源社区运营的一年半"
-featureimage: "covers/open-source-community-manage.svg"
+images:
+- covers/open-source-community-manage.svg
 date: 2022-06-05T08:29:29+08:00
 categories: 
 - 运营
@@ -9,19 +9,8 @@ tags:
 - community
 - KubeSphere
 description: "本篇文章我就以 KubeSphere 社区的运营为基础，讲讲我目前学到的开源社区运营经验以及这个工作带给我的惊喜。"
-weight: # 输入1可以顶置文章，用来给文章展示排序，不填就默认按时间排序
 draft: false 
 comments: true
-showToc: true # 显示目录
-TocOpen: true # 自动展开目录
-hidemeta: false # 是否隐藏文章的元信息，如发布日期、作者等
-disableShare: false # 底部不显示分享栏
-showbreadcrumbs: true #顶部显示当前路径
-cover:
-    image: ""
-    caption: ""
-    alt: ""
-    relative: false
 ---
 
 上一篇[文章](https://faweizhao26.github.io/posts/community/about-community-manage/)说到，2021 年 1 月底我加入青云，成为了一名开源社区（KubeSphere）的运营经理，至此已有一年半时间。

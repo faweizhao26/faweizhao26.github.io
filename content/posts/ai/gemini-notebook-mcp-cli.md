@@ -1,6 +1,7 @@
 ---
 title: "AI 智能体直接调用 Gemini 笔记"
-featureimage: "covers/gemini-notebook-mcp-cli.png"
+images:
+- covers/gemini-notebook-mcp-cli.png
 date: 2026-10-24T10:34:00+08:00
 categories:
   - AI
@@ -10,8 +11,6 @@ tags:
 description: "gemini-notebook-mcp-cli 给 Gemini 笔记做了 CLI、MCP 服务器和 AI 技能包，53 个工具把建笔记、加资料、生成播客整个工作流变成可编程接口。"
 draft: false
 comments: true
-showToc: true
-showbreadcrumbs: true
 ---
 
 Gemini 笔记（就是原来的 Google NotebookLM）这两年口碑不错：把文档、网页、视频丢进去，能生成摘要、问答、播客，甚至做出带引用来源的研究简报。但它一直有个别扭的地方——所有操作都得在网页里点，既写不进脚本，也没法让 AI Agent 替你去跑一遍。

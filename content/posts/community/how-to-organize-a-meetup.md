@@ -1,7 +1,7 @@
 ---
-
 title: "以线下 Meetup 为例，简单聊一聊技术社区的活动组织"
-featureimage: "covers/how-to-organize-a-meetup.svg"
+images:
+- covers/how-to-organize-a-meetup.svg
 date: 2022-06-20T19:05:29+08:00
 categories: 
 - 运营
@@ -10,19 +10,8 @@ tags:
 - KubeSphere
 - Meetup
 description: "本篇文章就以开源社区的线下 Meetup 为例，简单讲一讲如何组织一场社区的活动。"
-weight: # 输入1可以顶置文章，用来给文章展示排序，不填就默认按时间排序
 draft: false 
 comments: true
-showToc: true # 显示目录
-TocOpen: true # 自动展开目录
-hidemeta: false # 是否隐藏文章的元信息，如发布日期、作者等
-disableShare: false # 底部不显示分享栏
-showbreadcrumbs: true #顶部显示当前路径
-cover:
-    image: ""
-    caption: ""
-    alt: ""
-    relative: false
 ---
 
 正如我前两篇文章所讲，活动运营对社区运营来说是至关重要的环节。那么本篇文章就以开源社区的线下 Meetup 为例，简单讲一讲如何组织一场社区的活动。

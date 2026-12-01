@@ -1,7 +1,7 @@
 ---
-
 title: "再读《封神演义》，浅谈电影《封神》"
-featureimage: "covers/reading-fengshenyanyi.svg"
+images:
+- covers/reading-fengshenyanyi.svg
 date: 2023-08-20T21:30:55+08:00
 categories: 
 - 读书笔记
@@ -9,19 +9,8 @@ tags:
 - read
 - books
 description: ""
-weight: # 输入1可以顶置文章，用来给文章展示排序，不填就默认按时间排序
 draft: false 
 comments: true
-showToc: true # 显示目录
-TocOpen: true # 自动展开目录
-hidemeta: false # 是否隐藏文章的元信息，如发布日期、作者等
-disableShare: false # 底部不显示分享栏
-showbreadcrumbs: true #顶部显示当前路径
-cover:
-    image: ""
-    caption: ""
-    alt: ""
-    relative: false
 ---
 
 上个月，电影《封神》三部曲中的第一部上映，我早早的看了点映。看完之后，心情复杂，总觉得意犹未尽。于是回家之后就开始翻起了原著《封神演义》。再读此书，心中更是有了不同的感慨。最大的感慨就是，这书读起来跟原来不一样了。这也许就是因为随着年龄增长，看待事物的方式会发生变化。

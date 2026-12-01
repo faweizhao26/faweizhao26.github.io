@@ -1,26 +1,15 @@
 ---
-
 title: "做社区运营，我经常用到的工具有哪些？"
-featureimage: "covers/community-operation-tools.svg"
+images:
+- covers/community-operation-tools.svg
 date: 2023-04-07T20:26:26+08:00
 categories: 
 - 运营
 tags: 
 - community
 description: ""
-weight: # 输入1可以顶置文章，用来给文章展示排序，不填就默认按时间排序
 draft: false 
 comments: true
-showToc: true # 显示目录
-TocOpen: true # 自动展开目录
-hidemeta: false # 是否隐藏文章的元信息，如发布日期、作者等
-disableShare: false # 底部不显示分享栏
-showbreadcrumbs: true #顶部显示当前路径
-cover:
-    image: ""
-    caption: ""
-    alt: ""
-    relative: false
 ---
 
 古语云，工欲善其事，必先利其器。好的工具，可以使我们提高工作效率，避免一些重复劳动。做社区运营，要学会很多不同方向的技能，比如文章排版，视频剪辑，图片处理等等。所以，做社区运营，如果想提高效率，就需要用到一些不同方向的工具。
@@ -188,7 +177,7 @@ cover:
 
 ### 思维导图制作与共享
 
-推荐 [processon](processon.com)，免费版可以制作 9 个思维导图，还可以共享以及邀请他人协作 。
+推荐 [processon](https://www.processon.com/)，免费版可以制作 9 个思维导图，还可以共享以及邀请他人协作 。
 
 ### PDF 在线编辑工具
 

@@ -1,26 +1,15 @@
 ---
-
 title: "我的 2022 总结"
-featureimage: "covers/2022-summary.svg"
+images:
+- covers/2022-summary.svg
 date: 2023-01-01T11:27:29+08:00
 categories: 
 - 其他
 tags: 
 - summary
 description: ""
-weight: # 输入1可以顶置文章，用来给文章展示排序，不填就默认按时间排序
 draft: false 
 comments: true
-showToc: true # 显示目录
-TocOpen: true # 自动展开目录
-hidemeta: false # 是否隐藏文章的元信息，如发布日期、作者等
-disableShare: false # 底部不显示分享栏
-showbreadcrumbs: true #顶部显示当前路径
-cover:
-    image: ""
-    caption: ""
-    alt: ""
-    relative: false
 ---
 
 每次到了年末，我都会感叹这一年过的好快好快，今年也不例外。但我也一直认为，只要今年比去年有进步，那么这一年就不是那么的失败。这应该是我第三年写年终总结了，之前写的比较简单。今年既然提前写了，就多胡扯一些。

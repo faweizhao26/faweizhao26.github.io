@@ -1,9 +1,6 @@
 ---
 title: "隐私政策"
 description: "Fawei's Blog 隐私政策"
-showDate: false
-showReadingTime: false
-showViews: false
 ---
 
 最后更新日期：2026 年 8 月 5 日

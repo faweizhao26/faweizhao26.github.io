@@ -1,7 +1,7 @@
 ---
-
 title: "How to Organize a Community Event: A Meetup Example"
-featureimage: "covers/how-to-organize-a-meetup.svg"
+images:
+- covers/how-to-organize-a-meetup.svg
 date: 2022-06-20T19:05:29+08:00
 categories:
 - Community Ops
@@ -10,19 +10,8 @@ tags:
 - KubeSphere
 - Meetup
 description: "Using an open-source offline meetup as an example, I share how to organize a community event."
-weight: # Set to 1 to pin this post; leave empty to sort by date.
 draft: false
 comments: true
-showToc: true
-TocOpen: true
-hidemeta: false
-disableShare: false
-showbreadcrumbs: true
-cover:
-    image: ""
-    caption: ""
-    alt: ""
-    relative: false
 ---
 
 As I mentioned in the previous two posts, event operations are crucial for community operations. Using an offline open-source meetup as an example, I will walk through how to organize a community event.

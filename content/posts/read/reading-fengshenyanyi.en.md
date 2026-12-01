@@ -1,7 +1,7 @@
 ---
-
 title: "Revisiting 'The Investiture of the Gods' and the Film 'Creation of the Gods'"
-featureimage: "covers/reading-fengshenyanyi.svg"
+images:
+- covers/reading-fengshenyanyi.svg
 date: 2023-08-20T21:30:55+08:00
 categories:
 - Reading Notes
@@ -9,19 +9,8 @@ tags:
 - read
 - books
 description: ""
-weight: # Set to 1 to pin this post; leave empty to sort by date.
 draft: false
 comments: true
-showToc: true
-TocOpen: true
-hidemeta: false
-disableShare: false
-showbreadcrumbs: true
-cover:
-    image: ""
-    caption: ""
-    alt: ""
-    relative: false
 ---
 
 Last month, the first film in the "Creation of the Gods" trilogy was released. I watched an early screening. The feeling was mixed and left me wanting more, so I went back to the original novel "The Investiture of the Gods." Reading it again brought new thoughts. The biggest change is that the book reads differently now. Age changes how we see things.

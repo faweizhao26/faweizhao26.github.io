@@ -1,7 +1,7 @@
 ---
-
 title: "KubeSphere “闭源”之殇"
-featureimage: "covers/the-end-of-kubesphere.svg"
+images:
+- covers/the-end-of-kubesphere.svg
 date: 2025-08-01T16:26:26+08:00
 categories: 
 - 运营
@@ -9,19 +9,8 @@ tags:
 - community
 - KubeSphere
 description: "KubeSphere 开源的终结"
-weight: # 输入1可以顶置文章，用来给文章展示排序，不填就默认按时间排序
 draft: false 
 comments: true
-showToc: true # 显示目录
-TocOpen: true # 自动展开目录
-hidemeta: false # 是否隐藏文章的元信息，如发布日期、作者等
-disableShare: false # 底部不显示分享栏
-showbreadcrumbs: true #顶部显示当前路径
-cover:
-    image: ""
-    caption: ""
-    alt: ""
-    relative: false
 ---
 
 昨天，突然看到某个 KubeSphere 交流群里有个人发了一张图片：
