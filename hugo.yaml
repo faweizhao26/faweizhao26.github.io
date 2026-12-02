@@ -142,6 +142,11 @@ params:
     sidebar_icon_policy: groups
     sidebar_menu_foldable: true
 
+    # 页尾「最后修改」只显示日期，不带提交标题/哈希。
+    # 主题默认是 subject，会把内部提交信息（例如主题迁移那条）
+    # 直接展示给读者，对博客读者没有意义。
+    lastmod_commit: none
+
   # 页脚：fat 形态读取 data/footer/<语言>.yaml
   footer_center_info: ''
 
