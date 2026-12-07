@@ -1,12 +1,36 @@
-<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fawei's Blog">
+  <title>Fawei's Blog</title>
   <defs>
-    <linearGradient id="gradient" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#06B6D4"/>
-      <stop offset="1" stop-color="#3B82F6"/>
+    <!-- 底色：Paper 预设的墨蓝，向右下略深 -->
+    <linearGradient id="fb-canvas" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3E7CAE"/>
+      <stop offset="0.55" stop-color="#2B5F8C"/>
+      <stop offset="1" stop-color="#20496E"/>
+    </linearGradient>
+    <!-- 书页高光 -->
+    <linearGradient id="fb-page" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E4EFF8"/>
     </linearGradient>
   </defs>
-  <rect x="8" y="8" width="112" height="112" rx="24" fill="url(#gradient)"/>
-  <rect x="40" y="34" width="16" height="60" rx="6" fill="#FFFFFF"/>
-  <rect x="40" y="34" width="48" height="14" rx="6" fill="#FFFFFF"/>
-  <rect x="40" y="58" width="38" height="14" rx="6" fill="#FFFFFF"/>
+
+  <!-- 圆角方底 -->
+  <rect x="4" y="4" width="120" height="120" rx="30" fill="url(#fb-canvas)"/>
+
+  <!-- 内描边：浅色纸面上有边界，深色下不糊 -->
+  <rect x="4.75" y="4.75" width="118.5" height="118.5" rx="29.25"
+        fill="none" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1.5"/>
+
+  <!-- 书脊：一条就够了，压在 F 左侧留出空隙，22px 下也不会糊 -->
+  <rect x="30" y="34" width="10" height="60" rx="5" fill="#FFFFFF" fill-opacity="0.42"/>
+
+  <!-- 字母 F：主干 -->
+  <rect x="52" y="34" width="16" height="60" rx="6.5" fill="url(#fb-page)"/>
+  <!-- F 上横 -->
+  <rect x="52" y="34" width="44" height="16" rx="6.5" fill="url(#fb-page)"/>
+  <!-- F 中横：略短，末端留出朱砂点 -->
+  <rect x="52" y="60" width="30" height="15" rx="6" fill="url(#fb-page)"/>
+
+  <!-- 朱砂点：印章暗示，落在中横右端，与书脊形成对角呼应 -->
+  <circle cx="96" cy="67.5" r="7" fill="#C8553D"/>
 </svg>
