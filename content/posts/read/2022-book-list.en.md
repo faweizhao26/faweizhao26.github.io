@@ -1,7 +1,7 @@
 ---
 title: "Books I Read in 2022"
 images:
-- covers/2022-book-list.svg
+- covers/2022-book-list.png
 date: 2022-12-30T13:14:52+08:00
 categories:
 - Reading Notes
@@ -11,6 +11,7 @@ tags:
 description: ""
 draft: false
 comments: true
+lastmod: 2026-03-01
 ---
 
 Compared with last year, I made progress in both the number and the variety of books. I read about 19 books (there may be omissions), covering science fiction, history, mystery, popular science, open source, literature, and more.

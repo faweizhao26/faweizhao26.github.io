@@ -1,7 +1,7 @@
 ---
 title: "在荒诞与现实之间：《咸的玩笑》没能超越《一句顶一万句》"
 images:
-- covers/between-absurdity-and-reality-xian-de-wanxiao.svg
+- covers/between-absurdity-and-reality-xian-de-wanxiao.png
 date: 2026-01-20T00:00:00+08:00
 categories:
 - 读书笔记
@@ -13,6 +13,7 @@ tags:
 description: "《咸的玩笑》延续了刘震云的现实关怀，但整体完成度仍未达到《一句顶一万句》的高度。"
 draft: false
 comments: true
+lastmod: 2026-03-02
 ---
 
 花了几天时间，读完了刘震云的新作《咸的玩笑》。整体而言，这是一本完成度不低的作品，依然保持了刘震云一贯的叙事风格与现实关怀，但坦率说，它既不及《一句顶一万句》厚重，也不如《我叫刘跃进》有趣。

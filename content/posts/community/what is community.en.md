@@ -1,7 +1,7 @@
 ---
 title: "Community Basics 1 - What Is a Community"
 images:
-- covers/what-is-community.svg
+- covers/what-is-community.png
 date: 2022-08-16T16:55:29+08:00
 categories:
 - Community Ops
@@ -10,6 +10,7 @@ tags:
 description: ""
 draft: false
 comments: true
+lastmod: 2026-03-01
 ---
 ## The idea of a community
 

@@ -1,7 +1,7 @@
 ---
 title: "社区基础普及 1 —— 什么是社区"
 images:
-- covers/what-is-community.svg
+- covers/what-is-community.png
 date: 2022-08-16T16:55:29+08:00
 categories: 
 - 运营
@@ -10,6 +10,7 @@ tags:
 description: ""
 draft: false 
 comments: true
+lastmod: 2026-03-01
 ---
 ## 社区的概念
 

@@ -1,7 +1,7 @@
 ---
 title: "How a Non-Technical Person Built a Website with Codex + AI in Two Hours"
 images:
-- covers/codex-ai-website.svg
+- covers/codex-ai-website.png
 date: 2026-02-28T23:00:00+08:00
 categories:
 - AI
@@ -12,6 +12,7 @@ tags:
 description: "How a non-technical person built a website with Codex + AI in two hours"
 draft: false
 comments: true
+lastmod: 2026-03-01
 ---
 
 In recent years I have gradually developed a habit of reading ebooks, and I have collected many ebook resource sites.

@@ -1,7 +1,7 @@
 ---
 title: "Build a Free Blog with GitHub and Hugo"
 images:
-- covers/how-to-build-a-blog-website.svg
+- covers/how-to-build-a-blog-website.png
 date: 2022-07-24T15:01:29+08:00
 categories:
 - Life
@@ -11,6 +11,7 @@ tags:
 description: ""
 draft: false
 comments: true
+lastmod: 2026-03-01
 ---
 
 This post uses macOS as an example and shows how to build a free blog with GitHub and Hugo. It is a beginner-level tutorial.

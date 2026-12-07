@@ -1,7 +1,7 @@
 ---
 title: "The Pain of KubeSphere Going Closed"
 images:
-- covers/the-end-of-kubesphere.svg
+- covers/the-end-of-kubesphere.png
 date: 2025-08-01T16:26:26+08:00
 categories:
 - Community Ops
@@ -11,17 +11,18 @@ tags:
 description: "The end of KubeSphere open source"
 draft: false
 comments: true
+lastmod: 2026-03-01
 ---
 
 Yesterday I saw someone post this image in a KubeSphere group:
 
-![](https://raw.githubusercontent.com/faweizhao26/images/main/GxKe2kYasAA19Ta.png)
+![](/images/remote/GxKe2kYasAA19Ta.png)
 
 People reported that the official docs suddenly went offline and the mirror download entry disappeared. Other groups quickly erupted, guessing that KubeSphere was going closed source. The forum also had similar posts.
 
 Perhaps due to public pressure, the official team eventually released an [announcement](https://github.com/kubesphere/kubesphere/issues/6550) on GitHub and other channels.
 
-![](https://raw.githubusercontent.com/faweizhao26/images/main/20250801.png)
+![](/images/remote/20250801.png)
 
 From community reactions, this move caused strong dissatisfaction. Both community reputation and company reputation declined, and trust was damaged. From this outcome, the move helped no one.
 

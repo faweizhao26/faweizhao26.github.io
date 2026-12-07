@@ -1,7 +1,7 @@
 ---
 title: "六月读书记"
 images:
-- covers/reading-on-june.svg
+- covers/reading-on-june.png
 date: 2023-07-02T20:30:55+08:00
 categories: 
 - 读书笔记
@@ -11,6 +11,7 @@ tags:
 description: ""
 draft: false 
 comments: true
+lastmod: 2026-03-01
 ---
 
 六月读了几本不错的书，简单总结一下。

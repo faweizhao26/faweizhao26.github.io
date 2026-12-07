@@ -1,7 +1,7 @@
 ---
 title: "我设想的读书方法"
 images:
-- covers/how-to-read-one-book.svg
+- covers/how-to-read-one-book.png
 date: 2022-06-18T18:23:31+08:00
 categories: 
 - 读书笔记
@@ -10,6 +10,7 @@ tags:
 description: ""
 draft: false 
 comments: true
+lastmod: 2026-03-01
 ---
 
 在我的脑海里一直有一些关于读书的方法，即便我没有按照这些方法来读书，但我还是想将其梳理成文，或许对其他人会有帮助。

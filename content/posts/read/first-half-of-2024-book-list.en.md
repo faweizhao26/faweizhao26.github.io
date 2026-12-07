@@ -1,7 +1,7 @@
 ---
 title: "Reading Log for the First Half of 2024"
 images:
-- covers/first-half-of-2024-book-list.svg
+- covers/first-half-of-2024-book-list.png
 date: 2024-07-14T17:33:52+08:00
 categories:
 - Reading Notes
@@ -11,6 +11,7 @@ tags:
 description: ""
 draft: false
 comments: true
+lastmod: 2026-03-01
 ---
 
 Whenever it is time to summarize, I feel how fast time passes. Half of 2024 is already over. Thanks to a long Spring Festival holiday, I read nearly 20 books in the first half of the year. So here is a light summary.

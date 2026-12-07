@@ -1,7 +1,7 @@
 ---
 title: "How to Organize a Community Event: A Meetup Example"
 images:
-- covers/how-to-organize-a-meetup.svg
+- covers/how-to-organize-a-meetup.png
 date: 2022-06-20T19:05:29+08:00
 categories:
 - Community Ops
@@ -12,6 +12,7 @@ tags:
 description: "Using an open-source offline meetup as an example, I share how to organize a community event."
 draft: false
 comments: true
+lastmod: 2026-03-01
 ---
 
 As I mentioned in the previous two posts, event operations are crucial for community operations. Using an offline open-source meetup as an example, I will walk through how to organize a community event.
@@ -181,6 +182,6 @@ This helps evaluate whether the event met goals and stayed within budget, and im
 
 That is the process and key points for organizing an offline meetup. If you prefer a visual summary, see the mind map below.
 
-![](https://raw.githubusercontent.com/faweizhao26/images/main/meetup-organization.png)
+![](/images/remote/meetup-organization.png)
 
 > There is a comment system on this blog. You can log in with your GitHub account to leave a comment. I work in open-source community operations. I am far from an expert, but I would love to connect and discuss. My WeChat ID: zhaofawei26.

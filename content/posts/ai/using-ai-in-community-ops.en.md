@@ -1,7 +1,7 @@
 ---
 title: "How I Use AI in Work and Life Lately"
 images:
-- covers/using-ai-in-community-ops.svg
+- covers/using-ai-in-community-ops.png
 date: 2026-05-11T16:17:02+08:00
 categories:
 - AI
@@ -16,6 +16,7 @@ tags:
 description: "From building official websites and data dashboards to creating stickers and AI agents — how I use AI these days"
 draft: false
 comments: true
+lastmod: 2026-05-12
 ---
 
 In my [previous article](https://faweizhao26.github.io/posts/ai/codex-ai-website/), I shared the story of how I used AI to build a navigation website. Some of you might have already read it.

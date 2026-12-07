@@ -161,3 +161,9 @@ privacy:
   youtube:
     disabled: false
     privacyEnhanced: true
+
+# 「最后修改」的取值顺序：front matter 显式值优先，其次 git 提交时间，最后文章日期。
+# 2026-12 的主题迁移提交碰过全部内容文件，git 日期在那批文件上失真，
+# 因此各篇的迁移前真实日期已写回 front matter；此后新编辑请顺手更新 lastmod。
+frontmatter:
+  lastmod: ["lastmod", ":git", "date"]

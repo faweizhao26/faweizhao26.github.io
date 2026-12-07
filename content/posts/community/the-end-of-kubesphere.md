@@ -1,7 +1,7 @@
 ---
 title: "KubeSphere “闭源”之殇"
 images:
-- covers/the-end-of-kubesphere.svg
+- covers/the-end-of-kubesphere.png
 date: 2025-08-01T16:26:26+08:00
 categories: 
 - 运营
@@ -11,17 +11,18 @@ tags:
 description: "KubeSphere 开源的终结"
 draft: false 
 comments: true
+lastmod: 2026-03-01
 ---
 
 昨天，突然看到某个 KubeSphere 交流群里有个人发了一张图片：
 
-![](https://raw.githubusercontent.com/faweizhao26/images/main/GxKe2kYasAA19Ta.png)
+![](/images/remote/GxKe2kYasAA19Ta.png)
 
 有人反馈，KubeSphere 官方文档突然下线，而镜像下载的入口也不见了。紧接着其他的 KubeSphere 交流群也陆续开始“炸群”，纷纷猜测是不是 KubeSphere 要闭源了。而论坛也出现了类似的帖子。
 
 不知道是不是舆论开始发酵，官方才终于“姗姗来迟”的在 GitHub 等渠道发布了[公告](https://github.com/kubesphere/kubesphere/issues/6550)。
 
-![](https://raw.githubusercontent.com/faweizhao26/images/main/20250801.png)
+![](/images/remote/20250801.png)
 
 从目前的社区声音来看，此举引起了社区用户的极大不满，社区口碑和公司口碑双双下降，信誉值也受到了损害。所以，就目前的结果来说，这个操作真可谓是损人不利己。
 

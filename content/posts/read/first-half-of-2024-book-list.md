@@ -1,7 +1,7 @@
 ---
 title: "2024 上半年读书记录"
 images:
-- covers/first-half-of-2024-book-list.svg
+- covers/first-half-of-2024-book-list.png
 date: 2024-07-14T17:33:52+08:00
 categories: 
 - 读书笔记
@@ -11,6 +11,7 @@ tags:
 description: ""
 draft: false 
 comments: true
+lastmod: 2026-03-01
 ---
 
 每到需要总结或者可以总结的时候，就会感叹时间消逝之快。转眼间，2024 年的一半已经结束了。得益于过年假期时间的充足，今年上半年就读了将近 20 本书。想了一下，还是水一篇总结文章。

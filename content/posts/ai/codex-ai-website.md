@@ -1,7 +1,7 @@
 ---
 title: "一个非技术人员，用 Codex + AI 两小时做出网站的真实经历"
 images:
-- covers/codex-ai-website.svg
+- covers/codex-ai-website.png
 date: 2026-02-28T23:00:00+08:00
 categories:
 - AI
@@ -12,6 +12,7 @@ tags:
 description: "一个非技术人员用 Codex + AI 两小时做出网站的真实经历"
 draft: false
 comments: true
+lastmod: 2026-03-01
 ---
 
 这几年，我逐渐养成了阅读电子书的习惯，也陆续收藏了不少电子书资源网站。

@@ -1,7 +1,7 @@
 ---
 title: "大同游记：“特种兵式”旅游初体验"
 images:
-- covers/the-journey-to-datong.svg
+- covers/the-journey-to-datong.png
 date: 2023-06-30T15:30:29+08:00
 categories: 
 - 其他
@@ -10,6 +10,7 @@ tags:
 description: ""
 draft: false 
 comments: true
+lastmod: 2026-03-01
 ---
 
 端午三天小长假，可不能浪费了，一番讨论后，我和我老婆最终决定去山西大同。大同离北京比较近，人文气息浓厚，有云冈石窟、悬空寺等著名景点。这是我们选择大同的主要原因。
@@ -32,9 +33,9 @@ comments: true
 
 尽管有几个石窟没有开放，但开放的石窟，也令我大饱眼福。尤其是最高大的石窟内大佛，足足有十七米高，站在下面看，真是太震撼了。因为好多石窟内不让拍照，我就放几张外面的佛像照片吧。
 
-![](https://raw.githubusercontent.com/faweizhao26/images/main/IMG_2578.JPG)
+![](/images/remote/IMG_2578.JPG)
 
-![](https://raw.githubusercontent.com/faweizhao26/images/main/IMG_2576.JPG)
+![](/images/remote/IMG_2576.JPG)
 
 五点多我们逛完了云冈石窟，便打算直奔饭店。或许是在火车上站了两个半小时耗费了太多体力，我们此时也无力再去逛下个景点。
 
@@ -44,19 +45,19 @@ comments: true
 
 由于我们报了一日团，所以要早早出发去集合。有多早呢？凌晨四点半起床，五点半不到就到了集合点，五点四十上了大巴车。第一站是北岳恒山。
 
-![](https://raw.githubusercontent.com/faweizhao26/images/main/IMG_2599.JPG)
+![](/images/remote/IMG_2599.JPG)
 
 北岳恒山海拔两千多米，但我们是没法从底爬到顶的。因为上恒山只有两种方式，要不先坐缆车到半山腰，再自己往上爬，要不坐大巴到半山腰，再自己往上爬。这种半爬方式比较适合短途旅游，不适合爬山爱好者。我们选择坐了缆车，主要是缆车能鸟瞰恒山风景。但真正上去之后发现，恒山真没啥风景。
 
-![](https://raw.githubusercontent.com/faweizhao26/images/main/IMG_2618.JPG)
+![](/images/remote/IMG_2618.JPG)
 
 不过登顶还是有些吃力，从山顶下到索道入口时，腿已经开始疼痛并打颤（主要是缺乏锻炼导致）。
 
-![恒山顶峰](https://raw.githubusercontent.com/faweizhao26/images/main/IMG_2630.JPG)
+![恒山顶峰](/images/remote/IMG_2630.JPG)
 
 从恒山出发去悬空寺时，才十一点左右。两个景点相聚很近，车程还不到十分钟（因为悬空寺也属于恒山风景区）。悬空寺是我来大同比较期待的一个景点，但比较失望的一点是，因为来的较晚，没办法登临（进到悬空寺里面），此时排队登临预估要两到三个小时。所以，我们只能在下面远远的观望。不过细想还是挺震撼的，千年前的古人在峭壁旁打造一座寺庙，靠几根柱子支撑。
 
-![悬空寺](https://raw.githubusercontent.com/faweizhao26/images/main/IMG_2656.JPG)
+![悬空寺](/images/remote/IMG_2656.JPG)
 
 从悬空寺出发时已经下午一点左右，导游带我们去吃当地的削面，当然了，这个肯定是吃不饱的。毕竟是每人十块钱的伙食标准。吃完之后我们就继续坐大巴前往应县木塔了。
 
@@ -64,7 +65,7 @@ comments: true
 
 到达应县木塔后，是下午两点多，离开时是三点多。应县木塔这个景点，面积不大，真要逛的话，半小时就能逛完了。木塔也有近千年的历史了，为了保护它，现在只开放第一层，上面的几层是上不去的。木塔最神奇的一点是纯木制，使用卯榫结构，还是世界上最高的木塔。不过最让我震撼的，是围绕木塔有非常多的燕子，据说它们以木塔内的各种虫子为食，也是保证木塔千年不朽的其中一个原因。
 
-![应县木塔](https://raw.githubusercontent.com/faweizhao26/images/main/IMG_2660.JPG)
+![应县木塔](/images/remote/IMG_2660.JPG)
 
 三点多，我们这个一日团的所有景点就全部逛完了。五点多，大巴把我们带到集合点（大同古城旁）就散团了。但我和我老婆的步伐还没有停止。尽管今天起的早，爬了山，但我们还有余力去逛大同古城。
 
@@ -72,11 +73,11 @@ comments: true
 
 傍晚六点多，我们开始感觉饿了（白天吃的很少，消耗也大）。于是就在大同古城内找了个饭馆吃饭。吃完后就上了城墙。此时天还没黑，于是便在城墙上慢悠悠的逛。但景区内没什么风景，反而是天上的夕阳和暮云很美。
 
-![](https://raw.githubusercontent.com/faweizhao26/images/main/IMG_2681.JPG)
+![](/images/remote/IMG_2681.JPG)
 
 天黑之后，本想租一辆双人自行车，但这个项目太火爆了，根本排不到。在城墙上又逛了一会儿，我们便开始叫车回酒店。不过，因为大同古城内车非常多，又开始交通管制，我们连续叫了几辆车都没能成功。此时，我们身处南门，本想出了南门再打车，结果南门封闭不通行。所以，我们硬生生的又走了好长的路，中间穿过一条挤满游客的商业街，才终于从西门出了大同古城，顺利打上了车。我想，这或许是大同古城故意为之，让游客再去商业街消费消费。
 
-![大同古城夜景](https://raw.githubusercontent.com/faweizhao26/images/main/IMG_2691.JPG)
+![大同古城夜景](/images/remote/IMG_2691.JPG)
 
 第三天一早我们就坐上了高铁返回了北京。至此，为期两天的特种兵式旅游终于落下帷幕。
 

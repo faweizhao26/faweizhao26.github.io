@@ -1,7 +1,7 @@
 ---
 title: "Cheng Yaojin and Wei Xiaobao: Two Fortunate Generals, Two Different Lives"
 images:
-- covers/cheng-yaojin-and-wei-xiaobao.svg
+- covers/cheng-yaojin-and-wei-xiaobao.png
 date: 2025-04-01T00:00:00+08:00
 categories:
 - Reading Notes
@@ -12,6 +12,7 @@ tags:
 description: "Both are luck-favored figures, but Cheng Yaojin and Wei Xiaobao took very different life paths."
 draft: false
 comments: true
+lastmod: 2026-03-01
 ---
 
 In many literary works, there is a recurring type of character: they do not change their fate through extraordinary talent or impossible luck events, but by staying consistently "lucky" as if favored by destiny. In Chinese storytelling, this type is often called a "fortunate general."

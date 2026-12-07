@@ -1,7 +1,7 @@
 ---
 title: "Tools I Use Most in Community Operations"
 images:
-- covers/community-operation-tools.svg
+- covers/community-operation-tools.png
 date: 2023-04-07T20:26:26+08:00
 categories:
 - Community Ops
@@ -10,6 +10,7 @@ tags:
 description: ""
 draft: false
 comments: true
+lastmod: 2026-03-01
 ---
 
 As the saying goes, to do a good job, you need good tools. Good tools improve efficiency and reduce repetitive work. Community operations requires skills in many areas: writing, video editing, image processing, and more. To work efficiently, you need tools across these areas.
@@ -18,7 +19,7 @@ In this post I will share the tools I use most often.
 
 > TL;DR: see the mind map.
 
-![](https://raw.githubusercontent.com/faweizhao26/images/main/operator-tools-community.png)
+![](/images/remote/operator-tools-community.png)
 
 Shared mind map: https://www.processon.com/view/link/642fbae46c39056f08596ee3.
 

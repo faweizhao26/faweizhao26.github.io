@@ -1,7 +1,7 @@
 ---
 title: "What Skills a Community Operator Needs"
 images:
-- covers/what-abilities-you-need-to-have-if-you-are-community-manager.svg
+- covers/what-abilities-you-need-to-have-if-you-are-community-manager.png
 date: 2022-07-11T18:55:29+08:00
 categories:
 - Community Ops
@@ -10,6 +10,7 @@ tags:
 description: ""
 draft: false
 comments: true
+lastmod: 2026-03-01
 ---
 Community operations is still unfamiliar to many people. Operations as a role is relatively young. Many people are not sure what operators do, what responsibilities they have, and who is suitable for the job.
 

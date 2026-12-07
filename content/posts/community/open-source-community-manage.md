@@ -1,7 +1,7 @@
 ---
 title: "做开源社区运营的一年半"
 images:
-- covers/open-source-community-manage.svg
+- covers/open-source-community-manage.png
 date: 2022-06-05T08:29:29+08:00
 categories: 
 - 运营
@@ -11,6 +11,7 @@ tags:
 description: "本篇文章我就以 KubeSphere 社区的运营为基础，讲讲我目前学到的开源社区运营经验以及这个工作带给我的惊喜。"
 draft: false 
 comments: true
+lastmod: 2026-03-01
 ---
 
 上一篇[文章](https://faweizhao26.github.io/posts/community/about-community-manage/)说到，2021 年 1 月底我加入青云，成为了一名开源社区（KubeSphere）的运营经理，至此已有一年半时间。

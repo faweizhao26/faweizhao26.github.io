@@ -1,7 +1,7 @@
 ---
 title: "聊一聊电子阅读"
 images:
-- covers/e-reading.svg
+- covers/e-reading.png
 date: 2024-05-29T14:30:55+08:00
 categories: 
 - 读书笔记
@@ -11,6 +11,7 @@ tags:
 description: ""
 draft: false 
 comments: true
+lastmod: 2026-03-01
 ---
 
 得益于手机等智能设备的发展，电子阅读这种方式已经普及大众，甚至成为了很多人的主要读书方式。
@@ -46,7 +47,7 @@ comments: true
 
 在此次活动中，我挑战成功，拿到了奖励。
 
-![](https://raw.githubusercontent.com/faweizhao26/images/main/365-reading-v.jpg)
+![](/images/remote/365-reading-v.jpg)
 
 先说说，挑战成功的感受，并没有十分兴奋，反而有些疲累，有些如释重负。在挑战成功之后，我的阅读时间大幅缩减，一个月时间内只读完了一本书。
 

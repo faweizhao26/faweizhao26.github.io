@@ -1,7 +1,7 @@
 ---
 title: "以线下 Meetup 为例，简单聊一聊技术社区的活动组织"
 images:
-- covers/how-to-organize-a-meetup.svg
+- covers/how-to-organize-a-meetup.png
 date: 2022-06-20T19:05:29+08:00
 categories: 
 - 运营
@@ -12,6 +12,7 @@ tags:
 description: "本篇文章就以开源社区的线下 Meetup 为例，简单讲一讲如何组织一场社区的活动。"
 draft: false 
 comments: true
+lastmod: 2026-03-01
 ---
 
 正如我前两篇文章所讲，活动运营对社区运营来说是至关重要的环节。那么本篇文章就以开源社区的线下 Meetup 为例，简单讲一讲如何组织一场社区的活动。
@@ -183,6 +184,6 @@ comments: true
 
 以上就是一场线下 Meetup 的组织过程和注意事项，如果你不喜欢阅读长文字，可以直接参考下方的思维导图。
 
-![](https://raw.githubusercontent.com/faweizhao26/images/main/meetup-organization.png)
+![](/images/remote/meetup-organization.png)
 
 > 我的博客网站添加了评论系统，您只需要使用 GitHub 账号登录即可留言评论。我目前做着开源社区的运营工作，不敢说自己多专业，但非常欢迎您加我好友交流讨论，我的微信：zhaofawei26。

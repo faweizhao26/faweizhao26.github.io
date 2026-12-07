@@ -1,7 +1,7 @@
 ---
 title: "Between Absurdity and Reality: Why A Salty Joke Falls Short of A Sentence Is Worth Ten Thousand"
 images:
-- covers/between-absurdity-and-reality-xian-de-wanxiao.svg
+- covers/between-absurdity-and-reality-xian-de-wanxiao.png
 date: 2026-01-20T00:00:00+08:00
 categories:
 - Reading Notes
@@ -13,6 +13,7 @@ tags:
 description: "A Salty Joke continues Liu Zhenyun's social realism, but it does not reach the weight of A Sentence Is Worth Ten Thousand."
 draft: false
 comments: true
+lastmod: 2026-03-02
 ---
 
 I spent a few days finishing Liu Zhenyun's new novel *A Salty Joke*. Overall, it is a solid and complete work that still carries his signature narrative style and social concern. But frankly, it is neither as weighty as *A Sentence Is Worth Ten Thousand* nor as entertaining as *I Am Liu Yuejin*.

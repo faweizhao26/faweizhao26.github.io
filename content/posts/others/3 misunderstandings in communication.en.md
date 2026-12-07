@@ -1,7 +1,7 @@
 ---
 title: "Three Misconceptions in Communication"
 images:
-- covers/3-misunderstandings-in-communication.svg
+- covers/3-misunderstandings-in-communication.png
 date: 2022-08-24T15:25:29+08:00
 categories:
 - Life
@@ -10,6 +10,7 @@ tags:
 description: ""
 draft: false
 comments: true
+lastmod: 2026-03-01
 ---
 
 Whether at work or in life, communication is indispensable.

@@ -1,7 +1,7 @@
 ---
 title: "利用 GitHub 和 Hugo 免费搭建博客平台"
 images:
-- covers/how-to-build-a-blog-website.svg
+- covers/how-to-build-a-blog-website.png
 date: 2022-07-24T15:01:29+08:00
 categories: 
 - 其他
@@ -11,6 +11,7 @@ tags:
 description: ""
 draft: false 
 comments: true
+lastmod: 2026-03-01
 ---
 
 本篇文章将以 Mac 为例，教你如何利用 GitHub 和 Hugo 来免费搭建一个用于写博客的平台。不过本文只是初级教程。

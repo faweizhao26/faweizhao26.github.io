@@ -1,7 +1,7 @@
 ---
 title: "从工作到生活，我最近用 AI 干了哪些事"
 images:
-- covers/using-ai-in-community-ops.svg
+- covers/using-ai-in-community-ops.png
 date: 2026-05-11T16:17:02+08:00
 categories:
 - AI
@@ -16,6 +16,7 @@ tags:
 description: "从搭建官网到做小工具、数据看板，再到表情包和智能体——我最近用 AI 干了哪些事"
 draft: false
 comments: true
+lastmod: 2026-05-12
 ---
 
 [上一篇文章](https://faweizhao26.github.io/posts/ai/codex-ai-website/)里，我写了自己用 AI 做了一个导航网站的经历，应该有一些朋友已经看过了。

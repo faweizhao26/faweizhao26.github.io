@@ -1,7 +1,7 @@
 ---
 title: "Reading Notes: The Original 'Ring' Is Sci-Fi?"
 images:
-- covers/reading-notes-ring.svg
+- covers/reading-notes-ring.png
 date: 2023-06-06T22:50:52+08:00
 categories:
 - Reading Notes
@@ -11,6 +11,7 @@ tags:
 description: ""
 draft: false
 comments: true
+lastmod: 2026-03-01
 ---
 
 I do not remember when I watched the film "The Ring." I only remember Sadako crawling out of the TV. That iconic scene has been referenced in many works, mostly in a playful way.

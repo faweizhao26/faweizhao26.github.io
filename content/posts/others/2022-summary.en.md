@@ -1,7 +1,7 @@
 ---
 title: "My 2022 Recap"
 images:
-- covers/2022-summary.svg
+- covers/2022-summary.png
 date: 2023-01-01T11:27:29+08:00
 categories:
 - Life
@@ -10,6 +10,7 @@ tags:
 description: ""
 draft: false
 comments: true
+lastmod: 2026-03-01
 ---
 
 Every year-end I feel time flies, and this year is no exception. But I believe as long as I make progress compared with last year, the year is not a failure. This is my third year writing a year-end recap. This time I started early, so I will write a bit more.
@@ -53,7 +54,7 @@ I also joined a reading group started by OSCAR Open Source Reading, with speaker
 
 So far, my open-source participation has been mostly passive and tied to my job. My PRs were mainly content updates on the KubeSphere website. I did not join open-source events this year, which is a pity.
 
-![](https://raw.githubusercontent.com/faweizhao26/images/main/faweizhao26_contributions.png)
+![](/images/remote/faweizhao26_contributions.png)
 
 In 2023 I hope to participate more in open-source events (especially operations-related). If time and energy allow, I want to contribute more actively.
 
@@ -68,7 +69,7 @@ I still know too little about open source and community operations, so beyond wr
 Feel free to add me on WeChat.
 
 <div align=center>
-<img src="https://raw.githubusercontent.com/faweizhao26/images/main/WechatIMG1063.jpeg" width="200" height="250" />
+<img src="/images/remote/WechatIMG1063.jpeg" width="200" height="250" />
 </div>
 
 ## Closing

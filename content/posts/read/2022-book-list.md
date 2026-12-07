@@ -1,7 +1,7 @@
 ---
 title: "2022 年我读了这些书"
 images:
-- covers/2022-book-list.svg
+- covers/2022-book-list.png
 date: 2022-12-30T13:14:52+08:00
 categories: 
 - 读书笔记
@@ -11,6 +11,7 @@ tags:
 description: ""
 draft: false 
 comments: true
+lastmod: 2026-03-01
 ---
 
 相比去年，今年在读书的数量和类型两方面都有所突破。大致有 19 本（可能会有遗漏），涉及科幻、历史、推理、科普、科技科普（开源）、文学等多个方向。

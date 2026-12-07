@@ -1,7 +1,7 @@
 ---
 title: "Thoughts on E-Reading"
 images:
-- covers/e-reading.svg
+- covers/e-reading.png
 date: 2024-05-29T14:30:55+08:00
 categories:
 - Reading Notes
@@ -11,6 +11,7 @@ tags:
 description: ""
 draft: false
 comments: true
+lastmod: 2026-03-01
 ---
 
 Thanks to smartphones and smart devices, e-reading has become popular and is the main reading method for many people.
@@ -46,7 +47,7 @@ Last month, my 365-day challenge ended. It started on World Book Day last year.
 
 I completed the challenge and received the reward.
 
-![](https://raw.githubusercontent.com/faweizhao26/images/main/365-reading-v.jpg)
+![](/images/remote/365-reading-v.jpg)
 
 Surprisingly, I did not feel excited. I felt tired and relieved. After finishing, my reading time dropped sharply; I finished only one book in a month.
 

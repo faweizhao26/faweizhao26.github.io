@@ -1,7 +1,7 @@
 ---
 title: "Datong Trip: My First 'Special Forces' Tour"
 images:
-- covers/the-journey-to-datong.svg
+- covers/the-journey-to-datong.png
 date: 2023-06-30T15:30:29+08:00
 categories:
 - Life
@@ -10,6 +10,7 @@ tags:
 description: ""
 draft: false
 comments: true
+lastmod: 2026-03-01
 ---
 
 During the Dragon Boat Festival three-day holiday, my wife and I decided to visit Datong in Shanxi. It is close to Beijing and rich in history, with attractions like the Yungang Grottoes and the Hanging Temple. That is why we chose it.
@@ -32,9 +33,9 @@ At 3 pm we finally arrived. The grottoes take about two hours to visit. We had p
 
 Some caves were closed, but the open ones were still impressive. The largest Buddha is about 17 meters tall. Photos are not allowed inside, so here are a few of the exterior statues.
 
-![](https://raw.githubusercontent.com/faweizhao26/images/main/IMG_2578.JPG)
+![](/images/remote/IMG_2578.JPG)
 
-![](https://raw.githubusercontent.com/faweizhao26/images/main/IMG_2576.JPG)
+![](/images/remote/IMG_2576.JPG)
 
 We finished around 5 pm and went straight to dinner. Standing on the train drained our energy, so we skipped the next attraction.
 
@@ -44,19 +45,19 @@ After dinner, it was nearly 10 pm, so we returned to the hotel.
 
 Because we joined a one-day tour, we left early: up at 4:30 am, at the meeting point before 5:30, and on the bus at 5:40. The first stop was Mount Heng (the Northern Sacred Mountain).
 
-![](https://raw.githubusercontent.com/faweizhao26/images/main/IMG_2599.JPG)
+![](/images/remote/IMG_2599.JPG)
 
 Mount Heng is over 2,000 meters high. We could not climb from the base to the top. There are two options: take a cable car to mid-mountain and climb, or take a bus to mid-mountain and climb. This half-climb is fine for short trips but not for mountain lovers. We took the cable car for the view, but once up, the scenery was not that impressive.
 
-![](https://raw.githubusercontent.com/faweizhao26/images/main/IMG_2618.JPG)
+![](/images/remote/IMG_2618.JPG)
 
 Reaching the summit was still tiring. By the time we walked back down to the cable car station, our legs were shaking (mostly because of lack of exercise).
 
-![Mount Heng Summit](https://raw.githubusercontent.com/faweizhao26/images/main/IMG_2630.JPG)
+![Mount Heng Summit](/images/remote/IMG_2630.JPG)
 
 We left Mount Heng around 11 am. The Hanging Temple is only a 10-minute drive away (it is part of the Mount Heng scenic area). I had high expectations, but we arrived too late to enter. The wait time was estimated at two to three hours. So we only viewed it from below. Still, it was impressive: a temple built on a cliff supported by wooden pillars a thousand years ago.
 
-![Hanging Temple](https://raw.githubusercontent.com/faweizhao26/images/main/IMG_2656.JPG)
+![Hanging Temple](/images/remote/IMG_2656.JPG)
 
 We left around 1 pm. The guide took us to eat local knife-cut noodles, which were not enough (only 10 RMB per person). Then we took the bus to the Yingxian Wooden Pagoda.
 
@@ -64,7 +65,7 @@ Yingxian is not under Datong but under Shuozhou, yet it is nearby, so many tours
 
 We arrived around 2 pm and left after 3 pm. The site is small; a half hour is enough. The pagoda is nearly 1,000 years old, and only the first level is open for protection. It is the tallest wooden pagoda in the world, built entirely with mortise-and-tenon joints. The most stunning part was the swallows circling the pagoda, said to feed on insects that also protect it.
 
-![Yingxian Wooden Pagoda](https://raw.githubusercontent.com/faweizhao26/images/main/IMG_2660.JPG)
+![Yingxian Wooden Pagoda](/images/remote/IMG_2660.JPG)
 
 By 3 pm we had finished the tour. The bus dropped us near Datong Ancient City around 5 pm. We still had energy to explore.
 
@@ -72,11 +73,11 @@ Datong Ancient City is a reconstructed commercial area with attractions like Hua
 
 Around 6 pm we got hungry and ate inside the ancient city. Then we walked on the city wall. The scenery inside was ordinary, but the sunset and clouds were beautiful.
 
-![](https://raw.githubusercontent.com/faweizhao26/images/main/IMG_2681.JPG)
+![](/images/remote/IMG_2681.JPG)
 
 After dark we wanted to rent a tandem bike but the queue was too long. We kept walking and called a car, but traffic control in the ancient city made it hard. We were at the South Gate and wanted to exit, but it was closed. We walked a long way through a crowded commercial street and finally exited from the West Gate to get a taxi. It felt like the route was designed to make tourists spend more in the commercial street.
 
-![Datong Ancient City at Night](https://raw.githubusercontent.com/faweizhao26/images/main/IMG_2691.JPG)
+![Datong Ancient City at Night](/images/remote/IMG_2691.JPG)
 
 We took the high-speed train back to Beijing early the next morning. The two-day "special forces" trip was over.
 

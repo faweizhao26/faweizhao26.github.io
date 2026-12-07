@@ -1,7 +1,7 @@
 ---
 title: "Revisiting 'The Investiture of the Gods' and the Film 'Creation of the Gods'"
 images:
-- covers/reading-fengshenyanyi.svg
+- covers/reading-fengshenyanyi.png
 date: 2023-08-20T21:30:55+08:00
 categories:
 - Reading Notes
@@ -11,6 +11,7 @@ tags:
 description: ""
 draft: false
 comments: true
+lastmod: 2026-03-01
 ---
 
 Last month, the first film in the "Creation of the Gods" trilogy was released. I watched an early screening. The feeling was mixed and left me wanting more, so I went back to the original novel "The Investiture of the Gods." Reading it again brought new thoughts. The biggest change is that the book reads differently now. Age changes how we see things.
@@ -27,7 +28,7 @@ I am not a professional critic. Personally, I think it is good overall, but the 
 
 Overall, it is worth watching.
 
-![](https://raw.githubusercontent.com/faweizhao26/images/main/p2578190657.webp)
+![](/images/remote/p2578190657.webp)
 
 ## Then, the novel
 
@@ -61,7 +62,7 @@ When Jiang Ziya faces opponents who use strange magic, he labels them as "left-p
 
 Yang Jian also felt different. He warns others not to secretly use magic during阵法 observation, but in battle he often secretly releases his celestial hound. It is not exactly fair play.
 
-![](https://raw.githubusercontent.com/faweizhao26/images/main/p2896157217.webp)
+![](/images/remote/p2896157217.webp)
 
 ### The surprising story of Nezha
 
@@ -71,7 +72,7 @@ Nezha is the reincarnation of the spiritual pearl, destined to be a先锋 and he
 
 So it is fortunate that modern adaptations portray him as a hero.
 
-![](https://raw.githubusercontent.com/faweizhao26/images/main/p2896363705.webp)
+![](/images/remote/p2896363705.webp)
 
 ### The "femme fatale" trope and women without status
 
@@ -81,7 +82,7 @@ Women in the novel have low status, reflecting the era when it was written. The 
 
 If the story were written in the Shang or Zhou era, there might be more respected female generals (like Fu Hao). But in this novel, women are often附属. Even the capable Deng Chanyu is trapped by "chastity" norms and ends up with Tu Xingsun. It is conventional and feudal.
 
-![](https://raw.githubusercontent.com/faweizhao26/images/main/p2896518439.webp)
+![](/images/remote/p2896518439.webp)
 
 ## Summary
 
@@ -89,4 +90,4 @@ These are my subjective thoughts about the film and the classic novel. The tone 
 
 Finally, I really want to see Deng Chanyu in part two of the film.
 
-![](https://raw.githubusercontent.com/faweizhao26/images/main/fengshen-dengchanyu.gif)
+![](/images/remote/fengshen-dengchanyu.gif)

@@ -1,7 +1,7 @@
 ---
 title: "My Years in Community Operations"
 images:
-- covers/about-community-manage.svg
+- covers/about-community-manage.png
 date: 2022-05-24T22:29:29+08:00
 categories:
 - Community Ops
@@ -11,11 +11,12 @@ tags:
 description: "I will share what a community is, how to operate one, and what I have learned."
 draft: false
 comments: true
+lastmod: 2026-03-01
 ---
 
 > I will share what a community is, how to operate one, and what I have learned.
 
-![](https://s1.ax1x.com/2022/05/26/XA2WQ0.jpg)
+![](/images/remote/XA2WQ0.jpg)
 
 I graduated in 2014. In my first two years after graduation, my work was close to my major, ecology. But I felt the future was limited and wanted change. After some basic research, I decided to move to Beijing and enter the internet industry.
 

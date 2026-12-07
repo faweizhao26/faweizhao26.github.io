@@ -1,7 +1,7 @@
 ---
 title: "再读《封神演义》，浅谈电影《封神》"
 images:
-- covers/reading-fengshenyanyi.svg
+- covers/reading-fengshenyanyi.png
 date: 2023-08-20T21:30:55+08:00
 categories: 
 - 读书笔记
@@ -11,6 +11,7 @@ tags:
 description: ""
 draft: false 
 comments: true
+lastmod: 2026-03-01
 ---
 
 上个月，电影《封神》三部曲中的第一部上映，我早早的看了点映。看完之后，心情复杂，总觉得意犹未尽。于是回家之后就开始翻起了原著《封神演义》。再读此书，心中更是有了不同的感慨。最大的感慨就是，这书读起来跟原来不一样了。这也许就是因为随着年龄增长，看待事物的方式会发生变化。
@@ -27,7 +28,7 @@ comments: true
 
 总的来说，这部电影还是改编的不错的，值得一看。
 
-![](https://raw.githubusercontent.com/faweizhao26/images/main/p2578190657.webp) 
+![](/images/remote/p2578190657.webp) 
 
 ## 再谈原著
 
@@ -51,7 +52,7 @@ comments: true
 
 宿命（天命论），是书中贯穿始终的，是所有角色都不能抗拒（能抗拒也不敢）、无法逃脱的。作为封神这个大工程的包工头，姜子牙最终也只能享受人间富贵而无法修道成神，这也是他的宿命。
 
-![](https://raw.githubusercontent.com/faweizhao26/images/main/p2896916877.webp)
+![](/images/remote/p2896916877.webp)
 
 所以，作者在本书中推崇的这一大思想，是具有很大的时代局限性的。这样非常具有局限性的思想，也就使得这本书思想性非常薄弱。
 
@@ -71,7 +72,7 @@ comments: true
 
 还有我一直喜爱的杨戬，也着实颠覆了我的印象。每当杨戬陪同姜子牙去看截教门人布下的阵法，杨戬都会说一句，我们看阵，你们不能偷偷放法宝打我们。但每当杨戬上阵打仗，却常常偷偷放出哮天犬咬伤对方，这一招不可谓不损，与光明正大毫无关系。
 
-![](https://raw.githubusercontent.com/faweizhao26/images/main/p2896157217.webp)
+![](/images/remote/p2896157217.webp)
 
 ### 颠覆认知的哪吒故事
 
@@ -85,7 +86,7 @@ comments: true
 
 所以，很庆幸影视剧成功的把他改编成了一个英雄式人物。
 
-![](https://raw.githubusercontent.com/faweizhao26/images/main/p2896363705.webp)
+![](/images/remote/p2896363705.webp)
 
 ### 红颜祸水与没有地位的女人
 
@@ -93,7 +94,7 @@ comments: true
 
 似乎古人总喜欢将男人的失败归咎到女人身上，所以造就了“红颜祸水”这个词语。
 
-![](https://raw.githubusercontent.com/faweizhao26/images/main/p2896518439.webp)
+![](/images/remote/p2896518439.webp)
 
 另一方面，古代的女人没有地位，明朝成书的《封神演义》也难以不落窠臼。在书中，还是黄飞虎一家最能体现这一方面。黄飞虎的老婆和妹妹都被纣王害死，黄飞虎虽然很气愤，但并未就想立刻造反，他的造反还是被下属忽悠的。可能作者想以此塑造武成王忠君爱国的特点。与此同时，武成王黄飞虎的父亲黄滚则有过之而无不及，他的话可谓典中典，黄家世代忠良，怎能因为女人坏了君臣大义。黄滚口中的女人，一个是他亲女儿，一个是他儿媳。
 
@@ -105,4 +106,4 @@ comments: true
 
 最后说一句，我十分想看《封神》第二部的邓婵玉！
 
-![](https://raw.githubusercontent.com/faweizhao26/images/main/fengshen-dengchanyu.gif)
+![](/images/remote/fengshen-dengchanyu.gif)

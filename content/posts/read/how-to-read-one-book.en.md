@@ -1,7 +1,7 @@
 ---
 title: "How I Imagine Reading a Book"
 images:
-- covers/how-to-read-one-book.svg
+- covers/how-to-read-one-book.png
 date: 2022-06-18T18:23:31+08:00
 categories:
 - Reading Notes
@@ -10,6 +10,7 @@ tags:
 description: ""
 draft: false
 comments: true
+lastmod: 2026-03-01
 ---
 
 I have always had some ideas about how to read books. Even if I do not always follow them, I want to write them down in case they help others.

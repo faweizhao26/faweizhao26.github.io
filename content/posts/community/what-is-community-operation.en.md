@@ -1,7 +1,7 @@
 ---
 title: "Community Basics 2 - What Is Community Operations"
 images:
-- covers/what-is-community-operation.svg
+- covers/what-is-community-operation.png
 date: 2022-08-18T13:25:29+08:00
 categories:
 - Community Ops
@@ -10,6 +10,7 @@ tags:
 description: ""
 draft: false
 comments: true
+lastmod: 2026-03-01
 ---
 In the previous post I mentioned that a community (an online community) has a lifecycle, moving from zero to growth and eventually decline. To extend that lifecycle and keep a community healthy, we have to apply operational measures. That is what I call community operations.
 

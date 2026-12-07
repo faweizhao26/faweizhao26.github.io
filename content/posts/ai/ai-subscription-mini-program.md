@@ -1,7 +1,7 @@
 ---
 title: "我用 AI 做了一个小程序"
 images:
-- covers/ai-subscription-mini-program.svg
+- covers/ai-subscription-mini-program.png
 date: 2026-09-26T19:12:00+08:00
 categories:
   - AI
@@ -11,6 +11,7 @@ tags:
 description: "用 AI 把订阅管理的想法做成微信小程序，记录会员费用、预算与到期时间。"
 draft: false
 comments: true
+lastmod: 2026-10-15
 ---
 
 ## 会员费这事，我一直算不清

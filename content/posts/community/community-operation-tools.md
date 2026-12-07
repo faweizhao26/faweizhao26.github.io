@@ -1,7 +1,7 @@
 ---
 title: "做社区运营，我经常用到的工具有哪些？"
 images:
-- covers/community-operation-tools.svg
+- covers/community-operation-tools.png
 date: 2023-04-07T20:26:26+08:00
 categories: 
 - 运营
@@ -10,6 +10,7 @@ tags:
 description: ""
 draft: false 
 comments: true
+lastmod: 2026-03-01
 ---
 
 古语云，工欲善其事，必先利其器。好的工具，可以使我们提高工作效率，避免一些重复劳动。做社区运营，要学会很多不同方向的技能，比如文章排版，视频剪辑，图片处理等等。所以，做社区运营，如果想提高效率，就需要用到一些不同方向的工具。
@@ -18,7 +19,7 @@ comments: true
 
 > 太长不看版，见思维导图。
 
-![](https://raw.githubusercontent.com/faweizhao26/images/main/operator-tools-community.png)
+![](/images/remote/operator-tools-community.png)
 
 思维导图共享版：https://www.processon.com/view/link/642fbae46c39056f08596ee3。
 

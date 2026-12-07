@@ -1,7 +1,7 @@
 ---
 title: "做社区运营需要具备哪些能力"
 images:
-- covers/what-abilities-you-need-to-have-if-you-are-community-manager.svg
+- covers/what-abilities-you-need-to-have-if-you-are-community-manager.png
 date: 2022-07-11T18:55:29+08:00
 categories: 
 - 运营
@@ -10,6 +10,7 @@ tags:
 description: ""
 draft: false 
 comments: true
+lastmod: 2026-03-01
 ---
 社区运营这个岗位对很多人来说，还都比较陌生。其实扩大一下范围，运营这个岗位本身就比较年轻。很多人都不清楚运营到底是做什么的，有哪些工作职责，什么样的人适合做这个岗位。
 

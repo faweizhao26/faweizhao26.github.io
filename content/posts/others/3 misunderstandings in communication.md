@@ -1,7 +1,7 @@
 ---
 title: "沟通中的 3 个误区"
 images:
-- covers/3-misunderstandings-in-communication.svg
+- covers/3-misunderstandings-in-communication.png
 date: 2022-08-24T15:25:29+08:00
 categories: 
 - 其他
@@ -10,6 +10,7 @@ tags:
 description: ""
 draft: false 
 comments: true
+lastmod: 2026-03-01
 ---
 
 不管是在工作中，还是在生活中，沟通都是不可或缺的。

@@ -1,7 +1,7 @@
 ---
 title: "32 不是 23"
 images:
-- covers/2023-half-summary.svg
+- covers/2023-half-summary.png
 date: 2023-06-13T22:30:29+08:00
 categories: 
 - 其他
@@ -10,6 +10,7 @@ tags:
 description: ""
 draft: false 
 comments: true
+lastmod: 2026-03-01
 ---
 
 时间犹如影子，你永远抓不住它，你快它也快，你慢它也慢。

@@ -3,7 +3,7 @@ title: "隐私政策"
 description: "Fawei's Blog 隐私政策"
 ---
 
-最后更新日期：2026 年 8 月 5 日
+最后更新日期：2026 年 12 月 7 日
 
 本网站（faweizhao26.github.io，以下简称"本站"）由 Fawei 运营。我们重视您的隐私。本政策说明本站如何收集、使用和保护信息。
 
@@ -19,25 +19,17 @@ description: "Fawei's Blog 隐私政策"
 
 本站使用 [Umami Cloud](https://umami.is) 进行匿名访问统计。Umami 不使用 Cookie、不采集个人身份信息，仅统计页面浏览量、访问来源、设备类型等聚合数据，用于了解内容的受欢迎程度。详情请参阅 [Umami 隐私政策](https://umami.is/privacy)。
 
-### 3. 阅读量统计（不蒜子 / vercount）
-
-本站使用不蒜子（[vercount](https://cn.vercount.one)）统计文章阅读量。该服务基于访问请求进行计数，可能记录访问次数与 IP 地址等信息。
-
-### 4. 评论系统（giscus）
+### 3. 评论系统（giscus）
 
 本站的评论功能基于 [giscus](https://giscus.app)，由 GitHub Discussions 提供支持。发表评论需要登录 GitHub 账号，您的评论内容、GitHub 用户名与头像将公开展示。详情请参阅 [GitHub 隐私政策](https://docs.github.com/zh/site-policy/privacy-policies/github-privacy-statement) 与 [giscus 官方说明](https://giscus.app/)。
 
-### 5. 广告（Google AdSense）
+### 4. 静态资源
 
-本站展示 Google AdSense 广告。Google 及其合作伙伴可能会使用 Cookie（如 DoubleClick Cookie）在您访问本站及其他网站时投放广告，包括个性化广告。您可以通过 [Google 广告设置](https://adssettings.google.com) 管理或关闭个性化广告。详情请参阅 [Google 隐私政策](https://policies.google.com/privacy?hl=zh-CN)。
-
-### 6. 图片等静态资源
-
-本站部分图片（如头像、二维码）托管于 GitHub 的 raw 内容分发网络（raw.githubusercontent.com），加载这些图片时您的 IP 地址可能会被 GitHub 记录。
+本站的文章配图与站点图标均由本站域名直接提供（托管于 GitHub Pages），不经过第三方图床。加载这些资源时，请求会到达 GitHub Pages，其日志处理方式同上。
 
 ## Cookie 的使用
 
-本站自身不使用 Cookie。上述第三方服务（尤其是 Google AdSense）可能会使用 Cookie，具体请参阅各服务的隐私政策。您可以通过浏览器设置随时禁用或删除 Cookie。
+本站自身不使用 Cookie。上述第三方服务中，Umami 不使用 Cookie；giscus 在您登录 GitHub 发表评论时由 GitHub 处理会话，具体请参阅各服务的隐私政策。您可以通过浏览器设置随时禁用或删除 Cookie。
 
 ## 数据共享
 
@@ -48,7 +40,6 @@ description: "Fawei's Blog 隐私政策"
 您有权：
 
 - 通过浏览器设置禁用或清除 Cookie；
-- 通过 [Google 广告设置](https://adssettings.google.com) 退出个性化广告；
 - 通过浏览器开启"请勿跟踪"（Do Not Track）；
 - 就个人信息相关问题联系我们。
 

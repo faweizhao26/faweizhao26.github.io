@@ -1,7 +1,7 @@
 ---
 title: "我的 2022 总结"
 images:
-- covers/2022-summary.svg
+- covers/2022-summary.png
 date: 2023-01-01T11:27:29+08:00
 categories: 
 - 其他
@@ -10,6 +10,7 @@ tags:
 description: ""
 draft: false 
 comments: true
+lastmod: 2026-03-01
 ---
 
 每次到了年末，我都会感叹这一年过的好快好快，今年也不例外。但我也一直认为，只要今年比去年有进步，那么这一年就不是那么的失败。这应该是我第三年写年终总结了，之前写的比较简单。今年既然提前写了，就多胡扯一些。
@@ -53,7 +54,7 @@ comments: true
 
 目前为止，我参与开源还是比较被动的，因为做出的相关事情都是与我本职工作有关。我之前提交的 PR，也基本上是 KubeSphere 官网的内容改动（更新、优化）。在开源的活动方面，今年也未能参与，实在遗憾。
 
-![](https://raw.githubusercontent.com/faweizhao26/images/main/faweizhao26_contributions.png)
+![](/images/remote/faweizhao26_contributions.png)
 
 2023 年，希望能多多参与开源的活动（面向运营的）。如果有时间、精力和机会，希望能主动参与开源的贡献。
 
@@ -68,7 +69,7 @@ comments: true
 欢迎加我微信！
 
 <div align=center>
-<img src="https://raw.githubusercontent.com/faweizhao26/images/main/WechatIMG1063.jpeg" width="200" height="250" />
+<img src="/images/remote/WechatIMG1063.jpeg" width="200" height="250" />
 </div>
 
 ## 写在最后

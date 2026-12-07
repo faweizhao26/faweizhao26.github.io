@@ -1,7 +1,7 @@
 ---
 title: "June Reading Notes"
 images:
-- covers/reading-on-june.svg
+- covers/reading-on-june.png
 date: 2023-07-02T20:30:55+08:00
 categories:
 - Reading Notes
@@ -11,6 +11,7 @@ tags:
 description: ""
 draft: false
 comments: true
+lastmod: 2026-03-01
 ---
 
 I finished several good books in June and want to summarize briefly.

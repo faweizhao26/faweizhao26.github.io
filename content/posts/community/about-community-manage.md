@@ -1,7 +1,7 @@
 ---
 title: "我做社区运营这几年"
 images:
-- covers/about-community-manage.svg
+- covers/about-community-manage.png
 date: 2022-05-24T22:29:29+08:00
 categories: 
 - 运营
@@ -11,11 +11,12 @@ tags:
 description: "本文将从什么是社区、怎么运营社区、以及我的收获等几方面来简单总结。"
 draft: false 
 comments: true
+lastmod: 2026-03-01
 ---
 
 > 本文将从什么是社区、怎么运营社区、以及我的收获等几方面来进行分享。
 
-![](https://s1.ax1x.com/2022/05/26/XA2WQ0.jpg)
+![](/images/remote/XA2WQ0.jpg)
 
 我毕业于 2014 年，毕业最初的两年内，所做的工作基本都接近于我的专业——生态学。但彼时的我深感前途无望，意图求变。在做了一些简单的调研后，我决定成为一名北漂，转入互联网行业。
 
