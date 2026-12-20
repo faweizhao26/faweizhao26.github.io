@@ -33,6 +33,7 @@ languages:
     menus:
       main:
         - { identifier: about, name: "🙋🏻‍♂️ 关于", pageRef: /about, weight: 10 }
+        - { identifier: projects, name: 我的作品, pageRef: /projects, weight: 15 }
         - { identifier: community, name: 社区运营, pageRef: /posts/community, weight: 20 }
         - { identifier: ai, name: AI, pageRef: /posts/ai, weight: 30 }
         - { identifier: read, name: 读书, pageRef: /posts/read, weight: 40 }
@@ -49,6 +50,7 @@ languages:
     menus:
       main:
         - { identifier: about, name: About, pageRef: /about, weight: 10 }
+        - { identifier: projects, name: My Projects, pageRef: /projects, weight: 15 }
         - { identifier: community, name: Community Ops, pageRef: /posts/community, weight: 20 }
         - { identifier: ai, name: AI, pageRef: /posts/ai, weight: 30 }
         - { identifier: read, name: Reading, pageRef: /posts/read, weight: 40 }
