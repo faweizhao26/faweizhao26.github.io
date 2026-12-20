@@ -39,7 +39,6 @@ languages:
         - { identifier: read, name: 读书, pageRef: /posts/read, weight: 40 }
         - { identifier: life, name: 随笔, pageRef: /posts/others, weight: 50 }
         - { identifier: x, name: X, url: https://x.com/faweizhao, weight: 60 }
-        - { identifier: zhaoshuba, name: 找书吧, url: https://zhaoshuba.top, weight: 70 }
   en:
     label: English
     locale: en-US
@@ -56,7 +55,6 @@ languages:
         - { identifier: read, name: Reading, pageRef: /posts/read, weight: 40 }
         - { identifier: life, name: Essays, pageRef: /posts/others, weight: 50 }
         - { identifier: x, name: X, url: https://x.com/faweizhao, weight: 60 }
-        - { identifier: zhaoshuba, name: Zhaoshuba, url: https://zhaoshuba.top, weight: 70 }
 
 # 三项 Goldmark 前置：OINK 的原生 Markdown 组件依赖它们，Hugo 不会继承主题设置
 markup:

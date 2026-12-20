@@ -31,3 +31,17 @@
 .td-home-avatar.td-landing-section {
   padding-bottom: 0;
 }
+
+/* 给较宽的字体和英文菜单留出空间，窄屏仍由主题折叠。 */
+@media (min-width: 992px) {
+  .td-site-header .td-nav-menu-zone > .nav-link {
+    padding-inline: 6px;
+    gap: 5px;
+  }
+}
+
+.blog-projects {
+  max-width: 46rem;
+  margin-inline: auto;
+  padding-block: 2rem 3rem;
+}

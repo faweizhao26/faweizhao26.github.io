@@ -2,6 +2,7 @@
 title: 我的作品
 description: Fawei 做的小工具与个人项目
 translationKey: projects
+layout: projects
 ---
 
 ## 续简
@@ -13,3 +14,9 @@ translationKey: projects
 ![续简微信小程序码](/images/ai/ai-subscription-mini-program.jpg)
 
 [了解我是怎么做出这款小程序的]({{< relref "posts/ai/ai-subscription-mini-program.md" >}})
+
+## 找书吧
+
+这几年读电子书，我收藏了不少电子书资源网站。我把它们按类别整理到「找书吧」，点开卡片就能去对应的网站找书。
+
+[访问找书吧](https://zhaoshuba.top/) · [我用 Codex 搭建找书吧的经历]({{< relref "posts/ai/codex-ai-website.md" >}})
