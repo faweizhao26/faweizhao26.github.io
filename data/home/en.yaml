@@ -16,7 +16,7 @@ hero:
   align: center
   title_lines:
     - words: [{ text: Hi }]
-  lead: Operations notes and reading reflections<br>👏 Welcome<br>👇 Get in touch
+  lead: Operations notes and reading reflections<br>👏 Welcome
   actions:
     - { label: "👨🏻‍💻 Community Ops", url: posts/community/, style: primary }
     - { label: "📕 Reading", url: posts/read/, style: ghost }
