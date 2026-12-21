@@ -20,3 +20,9 @@ layout: projects
 这几年读电子书，我收藏了不少电子书资源网站。我把它们按类别整理到「找书吧」，点开卡片就能去对应的网站找书。
 
 [访问找书吧](https://zhaoshuba.top/) · [我用 Codex 搭建找书吧的经历]({{< relref "posts/ai/codex-ai-website.md" >}})
+
+## IvorySQL 社区运营看板
+
+为了跟踪 IvorySQL 社区的变化，我把 GitHub 上的贡献记录、各社交平台的粉丝增长和软件下载量汇总到一个看板里。团队也用它安排文章发布和社区活动，记录布道者的贡献，生成月报、季报和年报。
+
+[在 GitHub 查看源码和截图](https://github.com/faweizhao26/ivorysql-dashboard) · [打开看板（需登录）](https://ivorysql-dashboard.vercel.app/)

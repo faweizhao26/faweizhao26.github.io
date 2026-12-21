@@ -20,3 +20,9 @@ A WeChat Mini Program I built to track subscriptions for video, music, reading, 
 I built Zhaoshuba to keep my favorite ebook sites in one place. Browse by category and select a card to visit a site and look for a book.
 
 [Visit Zhaoshuba](https://zhaoshuba.top/) · [How I built it with Codex]({{< relref "posts/ai/codex-ai-website.md" >}})
+
+## IvorySQL Community Dashboard
+
+I built this dashboard to track GitHub activity, social media trends, and downloads for the IvorySQL community in one place. Our team also uses it to schedule posts and events, track contributions from community advocates, and generate monthly, quarterly, and annual reports.
+
+[View source and screenshots on GitHub](https://github.com/faweizhao26/ivorysql-dashboard) · [Open dashboard (sign-in required)](https://ivorysql-dashboard.vercel.app/)
