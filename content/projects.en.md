@@ -26,3 +26,9 @@ I built Zhaoshuba to keep my favorite ebook sites in one place. Browse by catego
 I built this dashboard to track GitHub activity, social media trends, and downloads for the IvorySQL community in one place. Our team also uses it to schedule posts and events, track contributions from community advocates, and generate monthly, quarterly, and annual reports.
 
 [View source and screenshots on GitHub](https://github.com/faweizhao26/ivorysql-dashboard) · [Open dashboard (sign-in required)](https://ivorysql-dashboard.vercel.app/)
+
+## AI Open Source Radar (AI 开源雷达)
+
+Each day I highlight an open source AI project on GitHub and explain what it helps you do. The project index groups past picks into five categories covering AI coding, agents, multimodal creation, local deployment, and knowledge tools.
+
+[Visit AI Open Source Radar (in Chinese)](https://felix080926-prog.github.io/AI-TOP/) · [Browse projects by category](https://felix080926-prog.github.io/AI-TOP/projects/)
