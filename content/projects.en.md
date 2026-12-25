@@ -5,6 +5,12 @@ translationKey: projects
 layout: projects
 ---
 
+## Owlet
+
+A free, open-source (MIT) macOS auto-zoom screen recorder and lightweight editor for Apple Silicon on macOS 13.3+. It runs fully locally and offline, with click-to-zoom, MediaPipe offline portrait cutout without a frame, 16 wallpapers and custom backgrounds, custom text or logo watermarks, shortcut bubbles, one-click offline Whisper subtitle models, 4K 60fps, and social exports under 10 MB.
+
+[View source on GitHub](https://github.com/faweizhao26/owlet) · [Download v1.0.0](https://github.com/faweizhao26/owlet/releases/tag/v1.0.0) · [How I built Owlet with AI and open-sourced it (in Chinese)](/posts/ai/owlet-open-source/)
+
 ## Xujian (续简)
 
 A WeChat Mini Program I built to track subscriptions for video, music, reading, and software. Enter your plans, prices, and dates to see estimated annual spending, how it compares with your budget, and what’s expiring soon. You can also edit, delete, and export your records.

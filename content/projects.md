@@ -5,6 +5,12 @@ translationKey: projects
 layout: projects
 ---
 
+## Owlet
+
+免费开源（MIT）的 macOS 自动缩放录屏与轻量剪辑工具（Apple Silicon macOS 13.3+），100% 本地离线运行。支持点击自动缩放、MediaPipe 离线无框人像抠图、16 套壁纸与自定义背景、自定义文字/Logo 水印、快捷键气泡、一键下载离线 Whisper 字幕模型、4K 60fps 与 &lt;10 MB 社媒轻量导出。
+
+[在 GitHub 查看源码](https://github.com/faweizhao26/owlet) · [下载 v1.0.0 安装包](https://github.com/faweizhao26/owlet/releases/tag/v1.0.0) · [我用 AI 做 Owlet 并决定开源的经历]({{< relref "posts/ai/owlet-open-source.md" >}})
+
 ## 续简
 
 我做的一款微信小程序，用来记清视频、音乐、读书和软件会员订阅。手动录入套餐、价格和有效期，就能在首页查看预计年度支出、预算情况和即将到期的订阅。订阅记录也可以修改、删除和导出。
